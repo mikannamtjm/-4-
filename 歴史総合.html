@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>歴史総合 テスト対策総まとめ＆予想問題集（p.106–133）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Balanced + Humanities & Education · headline-led hero · summary -> vocab tables -> quiz -> answers · Noto Serif JP + Noto Sans JP + IBM Plex Mono · crisp gallery white (#FFFFFF) + deep indigo (#1E3A8A) · radius 0 · hero emphasis count · open 1px hairlines · inline SVG data charts */
+
+:root {
+  --paper: #FFFFFF;
+  --ink: #111827;
+  --ink2: #374151;
+  --mute: #4B5563;
+  --hair: #D1D5DB;
+  --accent: #1D4ED8;
+  --accent-text: #1E3A8A;
+  --accent-2: #0F766E;
+  --accent-2-text: #115E59;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: 'Noto Sans JP', sans-serif;
+  line-height: 1.75;
+  padding: 68px clamp(24px, 10.4vw, 112px) 92px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.span-12 { grid-column: 1 / -1; }
+.span-8 { grid-column: 1 / span 8; }
+.span-4 { grid-column: 9 / -1; }
+.measure { max-width: 68ch; }
+
+/* Hero */
+.hero {
+  grid-column: 1 / -1;
+  padding-bottom: 48px;
+  border-bottom: 2px solid var(--ink);
+}
+
+h1 {
+  font-family: 'Noto Serif JP', serif;
+  font-weight: 700;
+  font-size: clamp(2.25rem, 4.8vw, 3.75rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin: 0 0 20px;
+  text-wrap: balance;
+  color: var(--ink);
+}
+
+.deck {
+  font-size: 1.0625rem;
+  color: var(--ink2);
+  max-width: 64ch;
+  margin: 0 0 36px;
+}
+
+.hero-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--hair);
+}
+
+.metric-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.metric-num {
+  font-family: 'Noto Serif JP', serif;
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--accent-text);
+  white-space: nowrap;
+}
+
+.metric-label {
+  font-size: 0.875rem;
+  color: var(--mute);
+  margin-top: 6px;
+}
+
+/* Navigation strip (open hairline) */
+.toc {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--hair);
+  margin-bottom: 16px;
+}
+
+.toc a {
+  color: var(--accent-text);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9375rem;
+}
+
+.toc a:hover {
+  text-decoration: underline;
+}
+
+/* Sections */
+.sec {
+  grid-column: 1 / -1;
+  padding-top: 72px;
+}
+
+.sec-head {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 24px;
+  align-items: baseline;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--ink);
+  margin-bottom: 32px;
+}
+
+.sec-head h2 {
+  grid-column: 1 / span 7;
+  font-family: 'Noto Serif JP', serif;
+  font-weight: 700;
+  font-size: clamp(1.625rem, 2.8vw, 2.25rem);
+  line-height: 1.25;
+  margin: 0;
+  color: var(--ink);
+}
+
+.sec-head p {
+  grid-column: 8 / -1;
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--mute);
+}
+
+h3 {
+  font-family: 'Noto Serif JP', serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin: 40px 0 16px;
+  color: var(--ink);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--hair);
+}
+
+p {
+  margin: 0 0 16px;
+  color: var(--ink2);
+}
+
+/* Open Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 24px 0 40px;
+  font-size: 0.9375rem;
+}
+
+thead th {
+  text-align: left;
+  font-family: 'IBM Plex Mono', 'Noto Sans JP', monospace;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--mute);
+  padding: 12px 12px 12px 0;
+  border-bottom: 2px solid var(--ink);
+  white-space: nowrap;
+}
+
+tbody td {
+  padding: 14px 16px 14px 0;
+  border-bottom: 1px solid var(--hair);
+  vertical-align: top;
+  color: var(--ink2);
+}
+
+td.col-num {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.8125rem;
+  color: var(--mute);
+  white-space: nowrap;
+  width: 48px;
+}
+
+td.col-page {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.8125rem;
+  color: var(--mute);
+  white-space: nowrap;
+  width: 72px;
+}
+
+td.col-unit {
+  font-size: 0.8125rem;
+  color: var(--mute);
+  width: 170px;
+}
+
+td.col-term {
+  font-weight: 700;
+  color: var(--ink);
+  width: 210px;
+}
+
+/* Two-column question layout */
+.q-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 40px;
+  margin: 16px 0 32px;
+}
+
+.q-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.q-item {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--hair);
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  column-gap: 12px;
+  align-items: start;
+}
+
+.q-no {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--accent-text);
+  white-space: nowrap;
+  padding-top: 2px;
+}
+
+.q-text {
+  color: var(--ink);
+  font-size: 0.96875rem;
+}
+
+.q-blank {
+  display: inline-block;
+  min-width: 96px;
+  border-bottom: 1px solid var(--ink);
+  text-align: center;
+  font-family: 'IBM Plex Mono', 'Noto Sans JP', monospace;
+  font-size: 0.875rem;
+  color: var(--accent-text);
+  padding: 0 6px;
+  margin: 0 3px;
+}
+
+.q-meta {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--mute);
+  margin-top: 4px;
+}
+
+/* Essay questions */
+.essay-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.essay-item {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--hair);
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  column-gap: 16px;
+}
+
+/* Data Reading Problems */
+.doc-block {
+  padding: 36px 0;
+  border-bottom: 1px solid var(--hair);
+}
+
+.doc-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 16px;
+}
+
+.doc-title {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+}
+
+.doc-source {
+  font-family: 'IBM Plex Mono', 'Noto Sans JP', monospace;
+  font-size: 0.8125rem;
+  color: var(--mute);
+  white-space: nowrap;
+}
+
+.source-quote {
+  border-left: 3px solid var(--accent);
+  padding: 4px 0 4px 20px;
+  margin: 20px 0;
+  color: var(--ink);
+  font-size: 0.96875rem;
+}
+
+.source-quote p {
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+
+.source-quote p:last-child {
+  margin-bottom: 0;
+}
+
+figure {
+  margin: 24px 0 28px;
+}
+
+figure .fig-title {
+  font-family: 'Noto Serif JP', serif;
+  font-weight: 700;
+  font-size: 1.0625rem;
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+
+figcaption {
+  font-size: 0.8125rem;
+  color: var(--mute);
+  margin-top: 8px;
+}
+
+/* Answer key */
+.ans-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 40px;
+}
+
+.ans-item {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--hair);
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  column-gap: 12px;
+  font-size: 0.9375rem;
+}
+
+.ans-term {
+  font-weight: 700;
+  color: var(--accent-text);
+}
+
+.ans-ref {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--mute);
+  margin-left: 8px;
+}
+
+.essay-ans-item {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--hair);
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  column-gap: 16px;
+}
+
+.ans-point {
+  font-size: 0.875rem;
+  color: var(--mute);
+  margin-top: 6px;
+}
+
+/* Note callout (open hairline, no box) */
+.note-line {
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  padding: 16px 0;
+  margin: 24px 0;
+  font-size: 0.9375rem;
+  color: var(--ink2);
+}
+
+@media (max-width: 860px) {
+  .hero-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .sec-head h2,
+  .sec-head p {
+    grid-column: 1 / -1;
+  }
+  .sec-head p {
+    margin-top: 8px;
+  }
+  .q-grid,
+  .ans-grid {
+    grid-template-columns: 1fr;
+  }
+  td.col-unit {
+    display: none;
+  }
+}
+
+@media print {
+  body {
+    padding: 20px;
+    font-size: 10.5pt;
+  }
+  .toc {
+    display: none;
+  }
+  .sec {
+    padding-top: 32px;
+    break-inside: auto;
+  }
+  .doc-block, .essay-item, .essay-ans-item {
+    break-inside: avoid;
+  }
+  .page-break {
+    break-before: page;
+  }
+}
+</style>
+</head>
+<body>
+<div class="page-grid">
+
+  <header class="hero">
+    <h1>歴史総合 テスト対策総まとめ＆予想問題集</h1>
+    <p class="deck">出題範囲である教科書p.106〜133（第3章「6 大衆の政治参加」「7 消費社会と大衆文化」および第4章「1 世界恐慌の時代」〜「4 第二次世界大戦の展開」）の記載内容のみに完全準拠し、太字語句の整理と実践的な予想問題・解答をまとめました。</p>
+    <div class="hero-metrics">
+      <div class="metric-item">
+        <span class="metric-num">92語</span>
+        <span class="metric-label">太字語句（本文75＋側注17）</span>
+      </div>
+      <div class="metric-item">
+        <span class="metric-num">50問</span>
+        <span class="metric-label">語句問題（一問一答・空欄補充）</span>
+      </div>
+      <div class="metric-item">
+        <span class="metric-num">20問</span>
+        <span class="metric-label">文章記述問題（背景・内容・影響）</span>
+      </div>
+      <div class="metric-item">
+        <span class="metric-num">5問</span>
+        <span class="metric-label">資料読解問題（史料・統計）</span>
+      </div>
+      <div class="metric-item">
+        <span class="metric-num">30問</span>
+        <span class="metric-label">正誤組み合わせ問題（X・Y 4択）</span>
+      </div>
+      <div class="metric-item">
+        <span class="metric-num">10問</span>
+        <span class="metric-label">時系列並べ替え問題（3項目）</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="目次">
+    <a href="#vocab-main">1. 本文の太字語句まとめ（75語）</a>
+    <a href="#vocab-side">2. 側注・資料内の太字語句（17語）</a>
+    <a href="#quiz-terms">3. 語句問題（50問）</a>
+    <a href="#quiz-essay">4. 文章記述問題（20問）</a>
+    <a href="#quiz-docs">5. 資料読解問題（5問）</a>
+    <a href="#quiz-xy">6. 正誤組み合わせ問題（30問）</a>
+    <a href="#quiz-order">7. 時系列並べ替え問題（10問）</a>
+    <a href="#answers">8. 解答・解説</a>
+  </nav>
+
+  <!-- SECTION 1: 本文の太字語句 -->
+  <section id="vocab-main" class="sec">
+    <div class="sec-head">
+      <h2>本文中の太字語句まとめ（全75語句）</h2>
+      <p>p.106〜133の本文中に太字で記載された語句を、教科書内の説明に沿って単元順に整理しています。</p>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>No.</th>
+          <th>ページ</th>
+          <th>単元</th>
+          <th>太字語句</th>
+          <th>教科書に基づく説明</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- 第3章 6 -->
+        <tr><td class="col-num">01</td><td class="col-page">p.107</td><td class="col-unit">6 大衆の政治参加</td><td class="col-term">男性普通選挙</td><td>19世紀半ば以降、欧米諸国で工業化が進展するなかで参政権が拡大され、フランス・アメリカ・ドイツなどで実現した男性に平等な普通選挙。日本では1925年に実現した。</td></tr>
+        <tr><td class="col-num">02</td><td class="col-page">p.107</td><td class="col-unit">6 大衆の政治参加</td><td class="col-term">女性参政権運動</td><td>職業を得て自立しようとする女性が増えるなか、男性と平等の参政権を求めておこった運動。1904年に国際女性参政権同盟が成立するなど20世紀初めに大きく盛り上がった。</td></tr>
+        <tr><td class="col-num">03</td><td class="col-page">p.107</td><td class="col-unit">6 大衆の政治参加</td><td class="col-term">日比谷焼打ち事件</td><td>日露戦争の講和に際して賠償金が得られないことに反発した東京での政治集会のあと、暴徒化した人々が大臣官邸や政府系の新聞社、警察署などを焼き打ちした事件。</td></tr>
+        <tr><td class="col-num">04</td><td class="col-page">p.107</td><td class="col-unit">6 大衆の政治参加</td><td class="col-term">憲政擁護運動（第1次護憲運動）</td><td>旧長州藩出身の陸軍軍人である桂太郎が第3次内閣を組織し、衆議院の過半数を占めた立憲政友会と協力しない立場をとると、立憲政友会や立憲国民党が大衆を動員して桂を批判した運動。</td></tr>
+        <tr><td class="col-num">05</td><td class="col-page">p.108</td><td class="col-unit">6 大衆の政治参加</td><td class="col-term">大正政変</td><td>第1次護憲運動で数万の人々が帝国議会を取りまき、暴動もおこって桂太郎内閣が退陣し、はじめて民衆運動により内閣が倒れたできごと。</td></tr>
+        <tr><td class="col-num">06</td><td class="col-page">p.108</td><td class="col-unit">6 大衆の政治参加</td><td class="col-term">民本主義</td><td>1916（大正5）年に政治学者の吉野作造がとなえた思想。民衆の意思にもとづいて民衆のために政治をおこなうことを主張し、議会中心の政治を確立するよう訴えた。</td></tr>
+        <tr><td class="col-num">07</td><td class="col-page">p.108</td><td class="col-unit">6 大衆の政治参加</td><td class="col-term">米騒動</td><td>1918（大正7）年、米価の高騰に対して富山県の女性たちが値上げ阻止の運動をおこしたことが新聞報道で広がり、全国各地で労働者が米屋などを襲撃した事件。寺内正毅内閣が退陣した。</td></tr>
+        <tr><td class="col-num">08</td><td class="col-page">p.108</td><td class="col-unit">6 大衆の政治参加</td><td class="col-term">原敬</td><td>立憲政友会総裁。米騒動で寺内正毅内閣が退陣したあと、衆議院議員としてはじめて首相に選ばれた。</td></tr>
+        <tr><td class="col-num">09</td><td class="col-page">p.108</td><td class="col-unit">6 大衆の政治参加</td><td class="col-term">大正デモクラシー</td><td>大正期に大衆が政治への影響力を増すなかで、参政権の拡大や議会中心の政治・社会運動などが展開された一連の民主主義的な動向。</td></tr>
+        <tr><td class="col-num">10</td><td class="col-page">p.108</td><td class="col-unit">6 大衆の政治参加</td><td class="col-term">労働運動</td><td>第一次世界大戦中に工業化の進展で労働者が増加し、ロシア革命の影響もあって、過酷な労働条件を改善するために労働争議や小作争議が頻発するなかでさかんになった運動。</td></tr>
+        <tr><td class="col-num">11</td><td class="col-page">p.108</td><td class="col-unit">6 大衆の政治参加</td><td class="col-term">治安維持法</td><td>1925（大正14）年に政府が制定した法律。天皇制の廃止や私有財産制度の否認を目的とする結社を取り締まった。</td></tr>
+        <tr><td class="col-num">12</td><td class="col-page">p.109</td><td class="col-unit">6 大衆の政治参加</td><td class="col-term">平塚らいてう</td><td>1911（明治44）年に青鞜社を結成し、女性の生きる道は結婚して母になることだけではないとして女性の解放を訴え、1920年には市川房枝らと新婦人協会を結成した人物。</td></tr>
+        <tr><td class="col-num">13</td><td class="col-page">p.109</td><td class="col-unit">6 大衆の政治参加</td><td class="col-term">青鞜社</td><td>1911（明治44）年に平塚らいてうらが結成した、日本の女性運動の出発点となった団体。</td></tr>
+        <tr><td class="col-num">14</td><td class="col-page">p.109</td><td class="col-unit">6 大衆の政治参加</td><td class="col-term">新婦人協会</td><td>1920（大正9）年に平塚らいてうや市川房枝らが女性の参政権を求めて結成した団体。女性の政治集会への参加を禁じた治安警察法の条文の廃止も求め、1922年に実現させた。</td></tr>
+        <tr><td class="col-num">15</td><td class="col-page">p.109</td><td class="col-unit">6 大衆の政治参加</td><td class="col-term">全国水平社</td><td>1922年に創立された組織。身分の廃止以後もきびしい差別や偏見に苦しんでいた被差別部落の人々が、みずからの行動で差別からの解放を勝ちとろうとし、人間としての誇りと自由・平等を訴える部落解放運動を展開した。</td></tr>
+
+        <!-- 第3章 7 -->
+        <tr><td class="col-num">16</td><td class="col-page">p.111</td><td class="col-unit">7 消費社会と大衆文化</td><td class="col-term">大衆消費社会</td><td>19世紀末から1920年代にかけてアメリカ合衆国で世界に先がけてあらわれた社会。大量生産方式により低価格の工業製品が登場し、自動車・家庭電化製品・日用品が大量に販売・消費された。</td></tr>
+        <tr><td class="col-num">17</td><td class="col-page">p.111</td><td class="col-unit">7 消費社会と大衆文化</td><td class="col-term">中産階級（新中間層）</td><td>アメリカの都市で増加した、専門職や事務職、販売員などに従事する層。日本でも会社員など定期的な給与（俸給）で生活する層として都市にあらわれた。</td></tr>
+        <tr><td class="col-num">18</td><td class="col-page">p.111</td><td class="col-unit">7 消費社会と大衆文化</td><td class="col-term">マスメディア</td><td>新聞・雑誌・映画・ラジオなどの情報伝達媒体。大量生産される商品を消費者に宣伝する広告の場となり、大衆の世論に強い影響を与えた。</td></tr>
+        <tr><td class="col-num">19</td><td class="col-page">p.111・113</td><td class="col-unit">7 消費社会と大衆文化</td><td class="col-term">ラジオ放送</td><td>1920年代にアメリカなどで始まり、日本では1925（大正14）年に東京・大阪・名古屋で始まった放送。1926年に日本放送協会（NHK）が設立され、速報性の高さから急速に普及した。</td></tr>
+        <tr><td class="col-num">20</td><td class="col-page">p.112</td><td class="col-unit">7 消費社会と大衆文化</td><td class="col-term">職業婦人</td><td>第一次世界大戦以降の都市化・工業化のなかで、教員やタイピスト、電話交換手などとして働くようになった女性たち。</td></tr>
+        <tr><td class="col-num">21</td><td class="col-page">p.112</td><td class="col-unit">7 消費社会と大衆文化</td><td class="col-term">関東大震災</td><td>1923（大正12）年9月1日におこり、東京・横浜など都市部の大部分が焼け野原となり、死者・行方不明者10万人超、被災者340万人にのぼった震災。混乱のなかで流言が広がり、多くの朝鮮人や中国人が殺害された。</td></tr>
+        <tr><td class="col-num">22</td><td class="col-page">p.112</td><td class="col-unit">7 消費社会と大衆文化</td><td class="col-term">百貨店</td><td>20世紀初めに東京や大阪で生まれ、当初は裕福な人々向けの呉服店だったが、1920年代後半には雑貨・洋服・家具なども扱い庶民も足を運ぶようになり、全国に広がった店舗。</td></tr>
+
+        <!-- 第4章 1 -->
+        <tr><td class="col-num">23</td><td class="col-page">p.117</td><td class="col-unit">1 世界恐慌の時代</td><td class="col-term">恐慌</td><td>1929年10月24日のニューヨーク株式市場（ウォール街）の株価大暴落を機に経済全体が麻痺し、銀行の連鎖倒産、工業生産高の半減、失業率25%に達した経済危機。海外にも波及した。</td></tr>
+        <tr><td class="col-num">24</td><td class="col-page">p.117</td><td class="col-unit">1 世界恐慌の時代</td><td class="col-term">ブロック化</td><td>1930年のアメリカの高関税政策に対抗し、イギリスがイギリス連邦内の関税を下げて連邦外の国に対して高関税をかけるなどしたことで生じた、世界経済の排他的な分断。</td></tr>
+        <tr><td class="col-num">25</td><td class="col-page">p.117</td><td class="col-unit">1 世界恐慌の時代</td><td class="col-term">ニューディール</td><td>1933年に政権についたフランクリン＝ローズヴェルト大統領が打ち出した一連の政策。自由主義と決別し、政府が恒常的に市場と経済に関与して失業者救済・価格引き上げ・TVA設立・ワグナー法や社会保障制度整備をおこなった。</td></tr>
+        <tr><td class="col-num">26</td><td class="col-page">p.118</td><td class="col-unit">1 世界恐慌の時代</td><td class="col-term">中立法</td><td>1930年代にアメリカの世論で孤立主義が強まるなか、1935年から議会が数次にわたって制定し、交戦国に対する武器の輸出や資金の供与（借款）を禁止した法律。</td></tr>
+        <tr><td class="col-num">27</td><td class="col-page">p.118</td><td class="col-unit">1 世界恐慌の時代</td><td class="col-term">金輸出解禁</td><td>1930（昭和5）年1月、浜口雄幸内閣（立憲民政党）がデフレ不況が予想される旧平価によってあえて断行し、1917（大正6）年以来の金本位制への復帰を果たした政策。</td></tr>
+        <tr><td class="col-num">28</td><td class="col-page">p.118</td><td class="col-unit">1 世界恐慌の時代</td><td class="col-term">昭和恐慌</td><td>世界恐慌の波及と、金輸出解禁にともなう円高による不況の二重の打撃を受け、日本経済がおちいった深刻な恐慌。</td></tr>
+        <tr><td class="col-num">29</td><td class="col-page">p.118</td><td class="col-unit">1 世界恐慌の時代</td><td class="col-term">農業恐慌</td><td>米などの農産物価格の下落に、アメリカへの生糸輸出の激減と繭価の暴落が加わり、養蚕地帯や凶作となった東北地方を中心に発生した深刻な農村の恐慌。</td></tr>
+        <tr><td class="col-num">30</td><td class="col-page">p.119</td><td class="col-unit">1 世界恐慌の時代</td><td class="col-term">高橋是清</td><td>1931（昭和6）年12月に成立した犬養毅内閣（立憲政友会）の蔵相。金輸出再禁止と積極財政をおこない、1933年頃に日本がいち早く恐慌から立ち直る道を開いた。</td></tr>
+        <tr><td class="col-num">31</td><td class="col-page">p.119</td><td class="col-unit">1 世界恐慌の時代</td><td class="col-term">金輸出再禁止</td><td>高橋是清蔵相がおこなった、銀行券と金との兌換を停止して金本位制から離脱する政策。これにより円相場が大幅に下落し、輸出に有利な円安の状態が生まれた。</td></tr>
+        <tr><td class="col-num">32</td><td class="col-page">p.119</td><td class="col-unit">1 世界恐慌の時代</td><td class="col-term">管理通貨制度</td><td>金輸出再禁止によって銀行券と金との兌換が停止され、金本位制から離脱して移行した通貨制度。</td></tr>
+        <tr><td class="col-num">33</td><td class="col-page">p.119</td><td class="col-unit">1 世界恐慌の時代</td><td class="col-term">積極財政</td><td>高橋是清蔵相が緊縮財政から転換しておこなった財政政策。赤字国債の発行によって軍事費や補助金、農村救済事業費を捻出した。</td></tr>
+
+        <!-- 第4章 2 -->
+        <tr><td class="col-num">34</td><td class="col-page">p.121</td><td class="col-unit">2 ファシズムの伸長と共産主義</td><td class="col-term">ファシズム</td><td>第一次世界大戦後、ヴェルサイユ体制に対する不満や社会的不安定さのなかで、イタリアやドイツに出現した独裁体制。</td></tr>
+        <tr><td class="col-num">35</td><td class="col-page">p.121</td><td class="col-unit">2 ファシズムの伸長と共産主義</td><td class="col-term">ローマ進軍</td><td>1922年、イタリアでムッソリーニがファシスト党の政権掌握の契機とした行動。これを機に政権を掌握し、1926年には一党独裁体制を成立させた。</td></tr>
+        <tr><td class="col-num">36</td><td class="col-page">p.121</td><td class="col-unit">2 ファシズムの伸長と共産主義</td><td class="col-term">ナチ党</td><td>正式名称は国民社会主義ドイツ労働者党。世界恐慌後の危機のなかで強力な指導力を掲げて国民の期待を集め、1932年の総選挙で第1党となった政党。</td></tr>
+        <tr><td class="col-num">37</td><td class="col-page">p.121</td><td class="col-unit">2 ファシズムの伸長と共産主義</td><td class="col-term">ヒトラー</td><td>ナチ党を率い、保守派や産業界の協力を得て1933年に内閣を樹立した人物。全権委任法を成立させて一党独裁体制を築き上げ、ナチ党総統として独裁的権力を掌握した。</td></tr>
+        <tr><td class="col-num">38</td><td class="col-page">p.121</td><td class="col-unit">2 ファシズムの伸長と共産主義</td><td class="col-term">全権委任法</td><td>1933年にヒトラーが成立させた、政府に立法権を与える法律。これによりナチ党以外の政党を解散させ、一党独裁体制を築き上げた。</td></tr>
+        <tr><td class="col-num">39</td><td class="col-page">p.122</td><td class="col-unit">2 ファシズムの伸長と共産主義</td><td class="col-term">全体主義</td><td>秘密警察と暴力、政府からの一方的な宣伝によって国民の思想や文化まで徹底して取り締まり、経済もその統制下におく国家体制。</td></tr>
+        <tr><td class="col-num">40</td><td class="col-page">p.122</td><td class="col-unit">2 ファシズムの伸長と共産主義</td><td class="col-term">人民戦線</td><td>1935年にコミンテルンが提唱した戦術。各国の共産党に、ファシズムに反対するすべての勢力と協力し、反ファシズム統一戦線を結成することを求めた。</td></tr>
+        <tr><td class="col-num">41</td><td class="col-page">p.123</td><td class="col-unit">2 ファシズムの伸長と共産主義</td><td class="col-term">スペイン内戦</td><td>1936年にスペインで人民戦線政府が結成されると、それに反対する旧勢力に支持されたフランコ将軍が反乱をおこして始まった内戦。独・伊がフランコ側を、ソ連や国際義勇軍が人民戦線側を支援し、1939年にフランコ側が勝利した。</td></tr>
+        <tr><td class="col-num">42</td><td class="col-page">p.123</td><td class="col-unit">2 ファシズムの伸長と共産主義</td><td class="col-term">日独伊防共協定</td><td>1936年に結ばれた日独防共協定に、1937年イタリアが加わって成立した協定。これにより日・独・伊3国の枢軸陣営が成立した。</td></tr>
+        <tr><td class="col-num">43</td><td class="col-page">p.123</td><td class="col-unit">2 ファシズムの伸長と共産主義</td><td class="col-term">ミュンヘン会談</td><td>1938年、ドイツがチェコスロヴァキアにズデーテン地方の割譲を要求した際、イギリス首相チェンバレンがドイツ・イタリア・フランスと開き、割譲を認めさせた会談（宥和政策）。</td></tr>
+        <tr><td class="col-num">44</td><td class="col-page">p.123・129</td><td class="col-unit">2 ファシズム／4 第二次大戦</td><td class="col-term">独ソ不可侵条約</td><td>1939年8月にドイツとソ連が結んだ条約。ドイツはポーランド侵攻にあたりソ連との衝突を避けるねらいがあり、ソ連は英仏への不信感と旧ロシア帝国領の回復をねらって応じた。秘密協定も結ばれた。</td></tr>
+
+        <!-- 第4章 3 -->
+        <tr><td class="col-num">45</td><td class="col-page">p.125</td><td class="col-unit">3 日中戦争への道</td><td class="col-term">第1次国共合作</td><td>1924年、ソ連やコミンテルンの援助を得て国内統一をめざした孫文の中国国民党と、中国共産党との間で正式に始まった協力関係。</td></tr>
+        <tr><td class="col-num">46</td><td class="col-page">p.125</td><td class="col-unit">3 日中戦争への道</td><td class="col-term">蒋介石</td><td>1925年の孫文死去後、国民党内で指導権を握った軍事指導者。北伐を展開し、共産党への弾圧を始めるとともに南京国民政府を成立させた。</td></tr>
+        <tr><td class="col-num">47</td><td class="col-page">p.125</td><td class="col-unit">3 日中戦争への道</td><td class="col-term">北伐</td><td>蒋介石が国民党の根拠地である広東から北上して軍閥を倒し、中国統一をめざして展開した軍事作戦。</td></tr>
+        <tr><td class="col-num">48</td><td class="col-page">p.125</td><td class="col-unit">3 日中戦争への道</td><td class="col-term">南京国民政府</td><td>1927年に蒋介石が共産党の弾圧を始めるとともに成立させた政府。1928年に張学良が帰属したことで形式的に中国全土を統一し、関税自主権の獲得や貨幣制度の統一を進めた。</td></tr>
+        <tr><td class="col-num">49</td><td class="col-page">p.125</td><td class="col-unit">3 日中戦争への道</td><td class="col-term">関税自主権</td><td>南京国民政府が不平等条約の改正につとめて獲得した権利。</td></tr>
+        <tr><td class="col-num">50</td><td class="col-page">p.126</td><td class="col-unit">3 日中戦争への道</td><td class="col-term">ロンドン海軍軍縮条約</td><td>1930（昭和5）年に浜口雄幸内閣が海軍の反対をおさえて結んだ軍縮条約。海軍は内閣を激しく攻撃した。</td></tr>
+        <tr><td class="col-num">51</td><td class="col-page">p.126</td><td class="col-unit">3 日中戦争への道</td><td class="col-term">関東軍</td><td>満州に駐留していた日本の軍隊。1928年の張作霖爆殺や、1931年9月18日の南満洲鉄道爆破（柳条湖事件）による満州事変を引き起こした。</td></tr>
+        <tr><td class="col-num">52</td><td class="col-page">p.126</td><td class="col-unit">3 日中戦争への道</td><td class="col-term">満州事変</td><td>1931（昭和6）年9月18日、関東軍が満州の占領をねらってみずから満鉄を爆破し（柳条湖事件）、これを中国側のしわざとして満州全域に自衛のためと称した軍事行動を広げた事件。</td></tr>
+        <tr><td class="col-num">53</td><td class="col-page">p.126</td><td class="col-unit">3 日中戦争への道</td><td class="col-term">満州国</td><td>関東軍が清朝最後の皇帝であった溥儀を執政（のち皇帝）として建国を宣言させた国家。事実上は日本の支配下におかれ、斎藤実内閣が日満議定書で承認した。</td></tr>
+        <tr><td class="col-num">54</td><td class="col-page">p.126</td><td class="col-unit">3 日中戦争への道</td><td class="col-term">五・一五事件</td><td>1932年5月15日、海軍青年将校らが首相官邸を襲撃し、犬養毅首相を射殺した事件。これ以後、1946年まで政党内閣は復活しなかった。</td></tr>
+        <tr><td class="col-num">55</td><td class="col-page">p.126</td><td class="col-unit">3 日中戦争への道</td><td class="col-term">二・二六事件</td><td>1936（昭和11）年2月26日、国家改造をめざした陸軍青年将校らが千数百名の兵士を率いて首相官邸などを占拠し、政府要人らを殺害した反乱。鎮圧されたが、陸軍は政治的主導権を握り首相の任命も左右するようになった。</td></tr>
+        <tr><td class="col-num">56</td><td class="col-page">p.127</td><td class="col-unit">3 日中戦争への道</td><td class="col-term">盧溝橋事件</td><td>1937（昭和12）年7月7日、北京近郊で日中両軍が衝突した事件。第1次近衛文麿内閣が戦線を拡大させ、日中戦争のきっかけとなった。</td></tr>
+        <tr><td class="col-num">57</td><td class="col-page">p.127</td><td class="col-unit">3 日中戦争への道</td><td class="col-term">日中戦争</td><td>1937年の盧溝橋事件を機に第1次近衛文麿内閣が戦線を拡大させ、国民政府も応戦して抗日民族統一戦線が成立し、宣戦布告のないまま始まった日本と中国の戦争。</td></tr>
+        <tr><td class="col-num">58</td><td class="col-page">p.127</td><td class="col-unit">3 日中戦争への道</td><td class="col-term">援蒋ルート</td><td>重慶に拠点を移した国民政府に対し、アメリカ・イギリス・ソ連などが日本への徹底抗戦を支えるために送った支援ルート（ビルマルート・仏印ルートなど）。</td></tr>
+
+        <!-- 第4章 4 -->
+        <tr><td class="col-num">59</td><td class="col-page">p.129</td><td class="col-unit">4 第二次世界大戦の展開</td><td class="col-term">第二次世界大戦</td><td>1939年9月のドイツ軍によるポーランド侵攻を受け、イギリスとフランスがドイツに宣戦してヨーロッパを戦場として始まった世界大戦。</td></tr>
+        <tr><td class="col-num">60</td><td class="col-page">p.129</td><td class="col-unit">4 第二次世界大戦の展開</td><td class="col-term">ド＝ゴール</td><td>1940年6月のフランス降伏後、亡命先のロンドンで自由フランス政府を組織し、抵抗運動（レジスタンス）を呼びかけた将軍。</td></tr>
+        <tr><td class="col-num">61</td><td class="col-page">p.129</td><td class="col-unit">4 第二次世界大戦の展開</td><td class="col-term">チャーチル</td><td>1940年5月にイギリスの戦時内閣の首相となり、ドイツによる空襲を受けながらも徹底的に抗戦してヒトラーにイギリス本土上陸を断念させた人物。</td></tr>
+        <tr><td class="col-num">62</td><td class="col-page">p.130</td><td class="col-unit">4 第二次世界大戦の展開</td><td class="col-term">日独伊三国同盟</td><td>1940（昭和15）年9月、日本が北部仏印に軍を進めたのとほぼ同時にドイツ・イタリアと結んだ同盟。これによりアメリカとの関係がいっそう悪化した。</td></tr>
+        <tr><td class="col-num">63</td><td class="col-page">p.130</td><td class="col-unit">4 第二次世界大戦の展開</td><td class="col-term">武器貸与法</td><td>1941年3月、アメリカが従来の中立法を改めて成立させた法律。イギリスなど反ファシズム諸国に大量の武器を提供した。</td></tr>
+        <tr><td class="col-num">64</td><td class="col-page">p.130</td><td class="col-unit">4 第二次世界大戦の展開</td><td class="col-term">日ソ中立条約</td><td>1941年4月に日本とソ連が結んだ条約。しかし同年6月に独ソ戦が始まり、1945年8月8日にはソ連が翌年まで有効であったこの条約を無視して日本に宣戦した。</td></tr>
+        <tr><td class="col-num">65</td><td class="col-page">p.131</td><td class="col-unit">4 第二次世界大戦の展開</td><td class="col-term">大西洋憲章</td><td>1941年8月、アメリカとイギリスが公表した、民族自決、貿易および資源の平等の自由などをうたった戦後構想。</td></tr>
+        <tr><td class="col-num">66</td><td class="col-page">p.131</td><td class="col-unit">4 第二次世界大戦の展開</td><td class="col-term">太平洋戦争</td><td>1941年12月8日（日本時間）、日本がイギリス領マレー半島とアメリカのハワイを奇襲し、両国に宣戦して始まった戦争。</td></tr>
+        <tr><td class="col-num">67</td><td class="col-page">p.131</td><td class="col-unit">4 第二次世界大戦の展開</td><td class="col-term">枢軸国</td><td>太平洋戦争の開戦後、日本に続いてドイツとイタリアもアメリカに宣戦し、戦争が世界規模に拡大するなかで連合国と対立した日・独・伊などの陣営。</td></tr>
+        <tr><td class="col-num">68</td><td class="col-page">p.131</td><td class="col-unit">4 第二次世界大戦の展開</td><td class="col-term">連合国共同宣言</td><td>1942年1月、アメリカ・イギリス・ソ連・中国など26カ国が発表し、大西洋憲章を戦後構想の原則として確認した宣言。</td></tr>
+        <tr><td class="col-num">69</td><td class="col-page">p.132</td><td class="col-unit">4 第二次世界大戦の展開</td><td class="col-term">大東亜共栄圏</td><td>日本が大西洋憲章に対抗して、戦争によるアジア民族の解放をかかげて建設をとなえた構想。しかし東南アジア各地を占領した実際の目的は軍事物資の獲得にあった。</td></tr>
+        <tr><td class="col-num">70</td><td class="col-page">p.132</td><td class="col-unit">4 第二次世界大戦の展開</td><td class="col-term">ミッドウェー海戦</td><td>1942（昭和17）年6月に日本がアメリカに大敗し、以後、戦局が劣勢に転じることになった海戦。</td></tr>
+        <tr><td class="col-num">71</td><td class="col-page">p.132</td><td class="col-unit">4 第二次世界大戦の展開</td><td class="col-term">カイロ宣言</td><td>1943年11月に米・英・中の首脳がカイロで会談して発表した対日処理方針。日本の降伏後に満洲・台湾などを中国に返還し、朝鮮を独立させることなどを求めた。</td></tr>
+        <tr><td class="col-num">72</td><td class="col-page">p.132</td><td class="col-unit">4 第二次世界大戦の展開</td><td class="col-term">テヘラン会談</td><td>1943年11月末に米・英・ソの首脳が開き、連合国軍の北フランス上陸作戦を協議した会談。</td></tr>
+        <tr><td class="col-num">73</td><td class="col-page">p.133</td><td class="col-unit">4 第二次世界大戦の展開</td><td class="col-term">ヤルタ会談</td><td>1945年2月に米・英・ソの首脳が開いた会談。ドイツ降伏後の占領政策などを協議し、ソ連が南樺太と千島列島の獲得を条件に対日参戦することに秘密裏に合意した。</td></tr>
+        <tr><td class="col-num">74</td><td class="col-page">p.133</td><td class="col-unit">4 第二次世界大戦の展開</td><td class="col-term">ポツダム宣言</td><td>1945年7月、トルーマン大統領（米）のもとで英・中首脳とともに発表され、日本軍の無条件降伏などを要求した宣言。日本は8月14日に受諾した。</td></tr>
+        <tr><td class="col-num">75</td><td class="col-page">p.133</td><td class="col-unit">4 第二次世界大戦の展開</td><td class="col-term">核開発競争</td><td>第二次世界大戦の終わりにアメリカが広島・長崎に原子爆弾を使用したことから、冷戦期につながった核兵器の開発競争。</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- SECTION 2: 側注・資料内の太字語句 -->
+  <section id="vocab-side" class="sec">
+    <div class="sec-head">
+      <h2>側注・資料内の太字語句（全17語句）</h2>
+      <p>本文の欄外にある側注や人物解説・資料見出しで太字になっている語句も漏れなく整理しました。</p>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>No.</th>
+          <th>ページ</th>
+          <th>分類</th>
+          <th>太字語句</th>
+          <th>教科書に基づく説明</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="col-num">S01</td><td class="col-page">p.108</td><td class="col-unit">側注</td><td class="col-term">寺内正毅内閣</td><td>1918年の米騒動の拡大により退陣した内閣。</td></tr>
+        <tr><td class="col-num">S02</td><td class="col-page">p.108</td><td class="col-unit">側注</td><td class="col-term">第2次護憲運動</td><td>1924（大正13）年に立憲政友会・憲政会・革新倶楽部の各政党が護憲三派を結成しておこない、第1次加藤高明内閣を組織して男性普通選挙を実現させた運動。</td></tr>
+        <tr><td class="col-num">S03</td><td class="col-page">p.109</td><td class="col-unit">側注・図版</td><td class="col-term">荊冠旗</td><td>1922年に創立された全国水平社の旗。</td></tr>
+        <tr><td class="col-num">S04</td><td class="col-page">p.113</td><td class="col-unit">人物・文化</td><td class="col-term">小林多喜二</td><td>『蟹工船』の作者で、1933年に築地警察署で虐殺された人物。</td></tr>
+        <tr><td class="col-num">S05</td><td class="col-page">p.113</td><td class="col-unit">人物・文化</td><td class="col-term">『蟹工船』</td><td>小林多喜二が著した作品。</td></tr>
+        <tr><td class="col-num">S06</td><td class="col-page">p.117</td><td class="col-unit">側注</td><td class="col-term">イギリス連邦</td><td>世界恐慌後にイギリスが連邦内の関税を下げて連邦外に高関税をかけ、世界経済のブロック化を招いた枠組み。</td></tr>
+        <tr><td class="col-num">S07</td><td class="col-page">p.117</td><td class="col-unit">人物</td><td class="col-term">フランクリン＝ローズヴェルト</td><td>1933年にアメリカ大統領に就任し、ニューディールといわれる一連の政策を打ち出した人物。</td></tr>
+        <tr><td class="col-num">S08</td><td class="col-page">p.118</td><td class="col-unit">側注</td><td class="col-term">テネシー川流域開発公社（TVA）</td><td>ニューディール政策の一環として、安価な電力供給や失業者の減少をめざして設立された公社。</td></tr>
+        <tr><td class="col-num">S09</td><td class="col-page">p.118</td><td class="col-unit">側注</td><td class="col-term">旧平価による金輸出解禁</td><td>1930年1月に浜口雄幸内閣がデフレ不況を予想しつつ断行した金輸出解禁。円高による不況をもたらした。</td></tr>
+        <tr><td class="col-num">S10</td><td class="col-page">p.119</td><td class="col-unit">側注</td><td class="col-term">赤字国債</td><td>高橋是清蔵相が積極財政において、軍事費や補助金、農村救済事業費を捻出するために発行した国債。</td></tr>
+        <tr><td class="col-num">S11</td><td class="col-page">p.122</td><td class="col-unit">側注</td><td class="col-term">ソ連の計画経済</td><td>スターリンの独裁体制下にあったソ連が実施し、社会主義的平等を達成した体制であると評価された経済の仕組み。</td></tr>
+        <tr><td class="col-num">S12</td><td class="col-page">p.122</td><td class="col-unit">側注・図解</td><td class="col-term">人民戦線戦術</td><td>1935年にコミンテルンが提唱した、ファシズムに反対するすべての勢力と協力して統一戦線を結成する戦術。</td></tr>
+        <tr><td class="col-num">S13</td><td class="col-page">p.126</td><td class="col-unit">人物</td><td class="col-term">溥儀</td><td>清朝最後の皇帝であり、関東軍によって満州国の執政（のち皇帝）に擁立された人物。</td></tr>
+        <tr><td class="col-num">S14</td><td class="col-page">p.127</td><td class="col-unit">人物</td><td class="col-term">汪兆銘</td><td>国民党の要人であった人物で、近衛内閣と交渉し、1940年に南京に新たな国民政府をつくった。</td></tr>
+        <tr><td class="col-num">S15</td><td class="col-page">p.131</td><td class="col-unit">側注</td><td class="col-term">大東亜戦争</td><td>太平洋戦争開戦当時の日本側の呼称に関する側注語句。</td></tr>
+        <tr><td class="col-num">S16</td><td class="col-page">p.131</td><td class="col-unit">人物</td><td class="col-term">東条英機</td><td>ハル＝ノート提示後にアメリカ・イギリスとの開戦を御前会議で最終的に決定した内閣の首相（開戦前は近衛内閣の陸相）。</td></tr>
+        <tr><td class="col-num">S17</td><td class="col-page">p.133</td><td class="col-unit">側注</td><td class="col-term">降伏文書の調印</td><td>1945年9月2日、戦艦ミズーリ号上で日本が連合国への降伏文書に調印し、第二次世界大戦が終わったできごと。</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- SECTION 3: 語句問題 50問 -->
+  <section id="quiz-terms" class="sec page-break">
+    <div class="sec-head">
+      <h2>第1問：語句問題（全50問）</h2>
+      <p>教科書p.106〜133の記述のみから作成した一問一答・空欄補充問題です。解答欄に適切な語句・人名・年号を答えなさい。</p>
+    </div>
+
+    <div class="q-grid">
+      <ol class="q-list">
+        <li class="q-item"><span class="q-no">Q01</span><div class="q-text">1904年に成立した国際組織を契機に、20世紀初めに大きく盛り上がった、男性と平等の参政権を求める女性の運動を何というか。<span class="q-meta">範囲：p.107</span></div></li>
+        <li class="q-item"><span class="q-no">Q02</span><div class="q-text">日露戦争の講和に際して賠償金が得られないことに反発した人々が、大臣官邸や政府系新聞社などを焼き打ちした事件を何というか。<span class="q-meta">範囲：p.107</span></div></li>
+        <li class="q-item"><span class="q-no">Q03</span><div class="q-text">第3次桂太郎内閣に対し、立憲政友会や立憲国民党が「閥族打破・憲政擁護」をとなえて大衆を動員し批判した運動を何というか。<span class="q-meta">範囲：p.107</span></div></li>
+        <li class="q-item"><span class="q-no">Q04</span><div class="q-text">第1次護憲運動で民衆が帝国議会を取りまき暴動もおこって桂内閣が退陣した、はじめて民衆運動により内閣が倒れたできごとを何というか。<span class="q-meta">範囲：p.108</span></div></li>
+        <li class="q-item"><span class="q-no">Q05</span><div class="q-text">1916年に「民衆の意思にもとづいて、民衆のために政治をおこなう」という<span class="q-blank">ア</span>をとなえ、議会中心の政治を訴えた政治学者は誰か。<span class="q-meta">範囲：p.108</span></div></li>
+        <li class="q-item"><span class="q-no">Q06</span><div class="q-text">1918年、米価の高騰に対して富山県の女性たちの運動から全国に広がり、寺内正毅内閣を退陣に追い込んだ事件を何というか。<span class="q-meta">範囲：p.108</span></div></li>
+        <li class="q-item"><span class="q-no">Q07</span><div class="q-text">米騒動のあと、衆議院議員としてはじめて首相に選ばれた立憲政友会総裁は誰か。<span class="q-meta">範囲：p.108</span></div></li>
+        <li class="q-item"><span class="q-no">Q08</span><div class="q-text">1924年に護憲三派を結成し、第2次護憲運動を経て組織され、男性普通選挙を実現させた内閣は第1次<span class="q-blank">　</span>内閣か。<span class="q-meta">範囲：p.108</span></div></li>
+        <li class="q-item"><span class="q-no">Q09</span><div class="q-text">1910年に幸徳秋水らが明治天皇の暗殺計画を疑われて処刑された事件を何というか。<span class="q-meta">範囲：p.108</span></div></li>
+        <li class="q-item"><span class="q-no">Q10</span><div class="q-text">1922年にコミンテルンの指導のもとでひそかに結成された日本の政党は何か。<span class="q-meta">範囲：p.108</span></div></li>
+        <li class="q-item"><span class="q-no">Q11</span><div class="q-text">1925年に政府が制定し、天皇制の廃止や私有財産制度の否認を目的とする結社を取り締まった法律を何というか。<span class="q-meta">範囲：p.108</span></div></li>
+        <li class="q-item"><span class="q-no">Q12</span><div class="q-text">1911年に日本の女性運動の出発点となる<span class="q-blank">ア</span>を結成し、『青鞜』創刊号に「元始、女性は太陽であった」と記した人物は誰か。<span class="q-meta">範囲：p.109</span></div></li>
+        <li class="q-item"><span class="q-no">Q13</span><div class="q-text">1920年に平塚らいてうや<span class="q-blank">ア</span>らが女性の参政権を求めて結成し、女性の政治集会への参加を禁じた治安警察法の条文廃止を実現させた団体は何か。<span class="q-meta">範囲：p.109</span></div></li>
+        <li class="q-item"><span class="q-no">Q14</span><div class="q-text">1922年に創立され、荊冠旗をかかげて人間としての誇りと自由・平等を訴える部落解放運動を展開した組織を何というか。<span class="q-meta">範囲：p.109</span></div></li>
+        <li class="q-item"><span class="q-no">Q15</span><div class="q-text">19世紀末から1920年代にアメリカ合衆国で世界に先がけてあらわれた、大量生産方式により自動車や家電製品などが大量に販売・消費される社会を何というか。<span class="q-meta">範囲：p.111</span></div></li>
+        <li class="q-item"><span class="q-no">Q16</span><div class="q-text">都市で増加した、専門職・事務職・販売員や会社員など定期的な給与（俸給）で生活する人々を何というか。<span class="q-meta">範囲：p.111–112</span></div></li>
+        <li class="q-item"><span class="q-no">Q17</span><div class="q-text">第一次世界大戦以降の日本で、教員やタイピスト、電話交換手などとして働くようになった女性たちを何というか。<span class="q-meta">範囲：p.112</span></div></li>
+        <li class="q-item"><span class="q-no">Q18</span><div class="q-text">1923年9月1日におこり、東京や横浜の大部分が焼け野原となった震災を何というか。<span class="q-meta">範囲：p.112</span></div></li>
+        <li class="q-item"><span class="q-no">Q19</span><div class="q-text">20世紀初めに東京や大阪で生まれ、1920年代後半には雑貨・洋服・家具も扱い庶民も訪れるようになった商業施設を何というか。<span class="q-meta">範囲：p.112</span></div></li>
+        <li class="q-item"><span class="q-no">Q20</span><div class="q-text">1925年に東京・大阪・名古屋で始まり、翌年には日本放送協会（NHK）が設立されて急速に普及した情報媒体は何か。<span class="q-meta">範囲：p.113</span></div></li>
+        <li class="q-item"><span class="q-no">Q21</span><div class="q-text">『蟹工船』を著し、1933年に築地警察署で虐殺された人物は誰か。<span class="q-meta">範囲：p.113</span></div></li>
+        <li class="q-item"><span class="q-no">Q22</span><div class="q-text">1929年10月24日にニューヨークのウォール街でおきた株価大暴落を機に、経済全体が麻痺した深刻な経済危機（大<span class="q-blank">　</span>）を何というか。<span class="q-meta">範囲：p.117</span></div></li>
+        <li class="q-item"><span class="q-no">Q23</span><div class="q-text">1930年のアメリカの高関税政策に対抗し、イギリスがイギリス連邦内の関税を下げて連邦外に高関税をかけるなどして招いた世界経済の現象を何というか。<span class="q-meta">範囲：p.117</span></div></li>
+        <li class="q-item"><span class="q-no">Q24</span><div class="q-text">1931年にアメリカの<span class="q-blank">　</span>大統領が出した、賠償金・戦債支払いの1年間停止措置を何（＝モラトリアム）というか。<span class="q-meta">範囲：p.117</span></div></li>
+        <li class="q-item"><span class="q-no">Q25</span><div class="q-text">1933年に政権についた<span class="q-blank">ア</span>大統領が、自由主義と決別して政府が市場と経済に関与するとして打ち出した一連の政策を何というか。<span class="q-meta">範囲：p.117</span></div></li>
+      </ol>
+
+      <ol class="q-list">
+        <li class="q-item"><span class="q-no">Q26</span><div class="q-text">ニューディール政策の一環として、安価な電力供給や失業者の減少をめざして設立された公社の名称（略称可）は何か。<span class="q-meta">範囲：p.118</span></div></li>
+        <li class="q-item"><span class="q-no">Q27</span><div class="q-text">1935年にアメリカで労働者の団結権・団体交渉権を認めた法律を何というか。<span class="q-meta">範囲：p.118</span></div></li>
+        <li class="q-item"><span class="q-no">Q28</span><div class="q-text">1935年からアメリカ議会が数次にわたり制定し、交戦国への武器輸出や借款を禁止した法律を何というか。<span class="q-meta">範囲：p.118</span></div></li>
+        <li class="q-item"><span class="q-no">Q29</span><div class="q-text">1930年1月、浜口雄幸内閣が旧平価によって断行した<span class="q-blank">ア</span>と世界恐慌が重なり、日本経済がおちいった深刻な恐慌を<span class="q-blank">イ</span>という。<span class="q-meta">範囲：p.118</span></div></li>
+        <li class="q-item"><span class="q-no">Q30</span><div class="q-text">1931年12月、犬養毅内閣の蔵相として<span class="q-blank">ア</span>をおこなって金本位制から離脱し、<span class="q-blank">イ</span>へ移行させた人物は誰か。<span class="q-meta">範囲：p.119</span></div></li>
+        <li class="q-item"><span class="q-no">Q31</span><div class="q-text">高橋是清が緊縮財政から転換し、赤字国債の発行によって軍事費や補助金、農村救済事業費を捻出した財政政策を何というか。<span class="q-meta">範囲：p.119</span></div></li>
+        <li class="q-item"><span class="q-no">Q32</span><div class="q-text">1922年、イタリアでファシスト党を率いる<span class="q-blank">ア</span>が政権を掌握する契機となった行動を何というか。<span class="q-meta">範囲：p.121</span></div></li>
+        <li class="q-item"><span class="q-no">Q33</span><div class="q-text">1932年のドイツ総選挙で第1党となった国民社会主義ドイツ労働者党（<span class="q-blank">ア</span>）を率い、翌年に内閣を樹立した人物は誰か。<span class="q-meta">範囲：p.121</span></div></li>
+        <li class="q-item"><span class="q-no">Q34</span><div class="q-text">1933年にヒトラーが成立させた、政府に立法権を与える法律を何というか。<span class="q-meta">範囲：p.121</span></div></li>
+        <li class="q-item"><span class="q-no">Q35</span><div class="q-text">秘密警察と暴力、一方的な宣伝によって国民の思想や文化まで徹底して取り締まり、経済も統制下におく国家体制を何というか。<span class="q-meta">範囲：p.122</span></div></li>
+        <li class="q-item"><span class="q-no">Q36</span><div class="q-text">1935年にコミンテルンが提唱した、ファシズムに反対するすべての勢力と協力して統一戦線を結成する戦術を何というか。<span class="q-meta">範囲：p.122</span></div></li>
+        <li class="q-item"><span class="q-no">Q37</span><div class="q-text">1936年にスペインで人民戦線政府が結成されたことに反対し、<span class="q-blank">ア</span>将軍が反乱をおこして始まった内戦を何というか。<span class="q-meta">範囲：p.123</span></div></li>
+        <li class="q-item"><span class="q-no">Q38</span><div class="q-text">1936年の日独防共協定に翌年イタリアが加わって成立した、日・独・伊3国の枢軸陣営を形成した協定を何というか。<span class="q-meta">範囲：p.123</span></div></li>
+        <li class="q-item"><span class="q-no">Q39</span><div class="q-text">1938年、ドイツのズデーテン地方割譲要求に対し、英・仏・独・伊の首脳が開いて割譲を認めさせた会談を何というか。<span class="q-meta">範囲：p.123</span></div></li>
+        <li class="q-item"><span class="q-no">Q40</span><div class="q-text">1939年8月、ドイツとソ連が結び、秘密協定でポーランドの分割などを定めた条約を何というか。<span class="q-meta">範囲：p.123・129</span></div></li>
+        <li class="q-item"><span class="q-no">Q41</span><div class="q-text">1924年に孫文の中国国民党と中国共産党の協力が正式に始まったことを何というか。<span class="q-meta">範囲：p.125</span></div></li>
+        <li class="q-item"><span class="q-no">Q42</span><div class="q-text">孫文の死後、国民党の指導権を握り、軍閥を倒して中国統一をめざす<span class="q-blank">ア</span>を展開し、1927年に<span class="q-blank">イ</span>を成立させた人物は誰か。<span class="q-meta">範囲：p.125</span></div></li>
+        <li class="q-item"><span class="q-no">Q43</span><div class="q-text">1930年、浜口雄幸内閣が海軍の反対をおさえて結び、海軍から激しい攻撃を受けることになった軍縮条約を何というか。<span class="q-meta">範囲：p.126</span></div></li>
+        <li class="q-item"><span class="q-no">Q44</span><div class="q-text">1931年9月18日、<span class="q-blank">ア</span>がみずから南満洲鉄道（満鉄）を爆破（<span class="q-blank">イ</span>）し、満州全域に軍事行動を広げた事件を<span class="q-blank">ウ</span>という。<span class="q-meta">範囲：p.126</span></div></li>
+        <li class="q-item"><span class="q-no">Q45</span><div class="q-text">関東軍が清朝最後の皇帝であった<span class="q-blank">ア</span>を執政（のち皇帝）として建国を宣言させた国家を何というか。<span class="q-meta">範囲：p.126</span></div></li>
+        <li class="q-item"><span class="q-no">Q46</span><div class="q-text">1932年5月15日に海軍青年将校らが犬養毅首相を射殺した事件を<span class="q-blank">ア</span>、1936年2月26日に陸軍青年将校らが首相官邸などを占拠した反乱を<span class="q-blank">イ</span>という。<span class="q-meta">範囲：p.126</span></div></li>
+        <li class="q-item"><span class="q-no">Q47</span><div class="q-text">1937年7月7日に北京近郊で日中両軍が衝突し、宣戦布告のないまま始まった<span class="q-blank">ア</span>の発端となった事件を何というか。<span class="q-meta">範囲：p.127</span></div></li>
+        <li class="q-item"><span class="q-no">Q48</span><div class="q-text">1940年6月のフランス降伏後、ロンドンで自由フランス政府を組織した将軍は<span class="q-blank">ア</span>、同年5月にイギリスの戦時内閣の首相となった人物は<span class="q-blank">イ</span>である。<span class="q-meta">範囲：p.129</span></div></li>
+        <li class="q-item"><span class="q-no">Q49</span><div class="q-text">1941年8月に米英が公表した戦後構想を<span class="q-blank">ア</span>といい、1942年1月に26カ国がこれを戦後構想の原則として確認した宣言を<span class="q-blank">イ</span>という。<span class="q-meta">範囲：p.131</span></div></li>
+        <li class="q-item"><span class="q-no">Q50</span><div class="q-text">1943年11月に米・英・中が対日処理方針を定めた<span class="q-blank">ア</span>、1945年2月に米・英・ソが開いた<span class="q-blank">イ</span>を経て、同年7月に日本軍の無条件降伏などを要求した<span class="q-blank">ウ</span>が発表された。<span class="q-meta">範囲：p.132–133</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- SECTION 4: 文章記述問題 20問 -->
+  <section id="quiz-essay" class="sec page-break">
+    <div class="sec-head">
+      <h2>第2問：文章記述問題（全20問）</h2>
+      <p>できごとの背景・仕組み・結果や影響について、教科書の記述をもとに簡潔な文章で説明しなさい。</p>
+    </div>
+
+    <ol class="essay-list measure">
+      <li class="essay-item"><span class="q-no">D01</span><div class="q-text">第一次世界大戦後、イギリス・ドイツ・アメリカなどで女性に参政権が付与され普通選挙が実現した背景には、大戦中のどのような状況があったか説明しなさい。<span class="q-meta">範囲：p.107</span></div></li>
+      <li class="essay-item"><span class="q-no">D02</span><div class="q-text">20世紀初頭の日本で、大衆によるデモや暴動が都市部を中心にたびたびおきた背景と、その中心となった人々について説明しなさい。<span class="q-meta">範囲：p.107</span></div></li>
+      <li class="essay-item"><span class="q-no">D03</span><div class="q-text">1924年の第1次加藤高明内閣以後、約8年間続いた政党内閣は、現代の議院内閣制とどのような点で異なっていたか説明しなさい。<span class="q-meta">範囲：p.108</span></div></li>
+      <li class="essay-item"><span class="q-no">D04</span><div class="q-text">第一次世界大戦中から戦後にかけて、日本の労働運動や社会主義運動がふたたびさかんになった理由と、それに対する政府の二つの対応を説明しなさい。<span class="q-meta">範囲：p.108</span></div></li>
+      <li class="essay-item"><span class="q-no">D05</span><div class="q-text">1898年制定の民法のもとで、平塚らいてうはどのようなことを訴え、新婦人協会では何を求めて活動したか説明しなさい。<span class="q-meta">範囲：p.109</span></div></li>
+      <li class="essay-item"><span class="q-no">D06</span><div class="q-text">1920年代の欧米諸国で、新聞・雑誌の発行数が飛躍的にのびた理由と、マスメディアが社会や政府に与えた影響について説明しなさい。<span class="q-meta">範囲：p.111</span></div></li>
+      <li class="essay-item"><span class="q-no">D07</span><div class="q-text">1923年の関東大震災の混乱のなかで、どのようなデマ（流言）が広がり、どのような悲劇がおきたか説明しなさい。<span class="q-meta">範囲：p.112</span></div></li>
+      <li class="essay-item"><span class="q-no">D08</span><div class="q-text">1929年にアメリカが大恐慌におちいった背景として、教科書が挙げている二つの要因を説明しなさい。<span class="q-meta">範囲：p.117</span></div></li>
+      <li class="essay-item"><span class="q-no">D09</span><div class="q-text">アメリカの恐慌がヨーロッパ諸国や日本に波及した仕組みについて、資金の動きと貿易（輸出）の面から説明しなさい。<span class="q-meta">範囲：p.117</span></div></li>
+      <li class="essay-item"><span class="q-no">D10</span><div class="q-text">フランクリン＝ローズヴェルトのニューディール政策は、アメリカの従来の考え方とどのように異なり、社会保障や労働者の権利の面でどのような変化をもたらしたか説明しなさい。<span class="q-meta">範囲：p.117–118</span></div></li>
+      <li class="essay-item"><span class="q-no">D11</span><div class="q-text">昭和恐慌において、とくに養蚕地帯や東北地方を中心に深刻な農業恐慌が発生した理由と、財閥に対する批判が強まった理由をそれぞれ説明しなさい。<span class="q-meta">範囲：p.118</span></div></li>
+      <li class="essay-item"><span class="q-no">D12</span><div class="q-text">高橋是清の政策によって日本が主要国にさきがけていち早く恐慌から立ち直った一方で、農村や社会にはどのような問題が残ったか説明しなさい。<span class="q-meta">範囲：p.119</span></div></li>
+      <li class="essay-item"><span class="q-no">D13</span><div class="q-text">第一次世界大戦後、戦勝国であったイタリアでムッソリーニのファシスト党が支持をのばし政権を掌握した背景を説明しなさい。<span class="q-meta">範囲：p.121</span></div></li>
+      <li class="essay-item"><span class="q-no">D14</span><div class="q-text">1930年代の日本は、なぜドイツやイタリアと同じ「ファシズム」とみなされたのか、軍部のあり方にふれて説明しなさい。<span class="q-meta">範囲：p.122</span></div></li>
+      <li class="essay-item"><span class="q-no">D15</span><div class="q-text">スペイン内戦が「ファシズムと人民戦線の国際的対決の場」となった理由を、各国の介入のようすから説明しなさい。<span class="q-meta">範囲：p.123</span></div></li>
+      <li class="essay-item"><span class="q-no">D16</span><div class="q-text">1939年にソ連がイギリス・フランスとの交渉ではなく、ドイツと独ソ不可侵条約を結ぶ道を選んだ理由を、ソ連側の視点から説明しなさい。<span class="q-meta">範囲：p.123・129</span></div></li>
+      <li class="essay-item"><span class="q-no">D17</span><div class="q-text">1933年に日本が国際連盟の脱退を通告するに至った直接のきっかけ（連盟の勧告内容）を説明しなさい。<span class="q-meta">範囲：p.126</span></div></li>
+      <li class="essay-item"><span class="q-no">D18</span><div class="q-text">日中戦争において、中国で共産党への弾圧をやめて抗日民族統一戦線が成立するきっかけとなったできごとと、日本が外交交渉の道をみずから閉ざした声明について説明しなさい。<span class="q-meta">範囲：p.127</span></div></li>
+      <li class="essay-item"><span class="q-no">D19</span><div class="q-text">1940年9月に日本が北部仏印に軍を進め、日独伊三国同盟を結んだねらいは何であったか説明しなさい。<span class="q-meta">範囲：p.130</span></div></li>
+      <li class="essay-item"><span class="q-no">D20</span><div class="q-text">1945年7月のポツダム宣言発表から、8月14日の受諾に至るまでの日本政府の対応と、その間にアメリカ・ソ連がおこなった行動を説明しなさい。<span class="q-meta">範囲：p.133</span></div></li>
+    </ol>
+  </section>
+
+  <!-- SECTION 5: 資料読解問題 5問 -->
+  <section id="quiz-docs" class="sec page-break">
+    <div class="sec-head">
+      <h2>第3問：資料読解問題（全5問）</h2>
+      <p>教科書に掲載された資料・統計データをもとに問いに答えなさい。</p>
+    </div>
+
+    <!-- 資料1 -->
+    <article class="doc-block">
+      <div class="doc-header">
+        <h3 class="doc-title" style="border:none; margin:0; padding:0;">資料問題 1：第一次世界大戦後のドイツにおける女性の労働と復員政策</h3>
+        <span class="doc-source">出典：教科書 p.107 資料A [8]</span>
+      </div>
+      <p class="measure">次の資料は、第一次世界大戦の終結直後（1918年11月）に出された「ドイツの復員政策の基本方針」の一部である。これを読んで下の問いに答えなさい。</p>
+      <div class="source-quote measure">
+        <p>大戦中に男性の仕事を担った女性が戦後解雇される順序：</p>
+        <p>① 就業の必要のない女性<br>
+        ② 他の職業への移行が可能か、以前その職に従事していた女性<br>
+        ③ 解雇後の就職口があるか、故郷で生活できる出稼ぎの独身女性<br>
+        ④ 未成年で教育課程への編入が可能（な女性）</p>
+      </div>
+      <ol class="q-list measure">
+        <li class="q-item"><span class="q-no">S1-1</span><div class="q-text">第一次世界大戦中、ヨーロッパ諸国で女性が軍事産業などに動員されたのはなぜか。本文の記述をもとに簡潔に答えなさい。</div></li>
+        <li class="q-item"><span class="q-no">S1-2</span><div class="q-text">資料の解雇順序①〜④から読み取れる、戦後のドイツ政府が女性を職場から解雇する際に配慮していた点、およびこの方針が設けられた目的は何か。資料と大戦中の状況から考察して答えなさい。</div></li>
+      </ol>
+    </article>
+
+    <!-- 資料2 -->
+    <article class="doc-block">
+      <div class="doc-header">
+        <h3 class="doc-title" style="border:none; margin:0; padding:0;">資料問題 2：各国における普通選挙の制定年と日本の選挙制度の変遷</h3>
+        <span class="doc-source">出典：教科書 p.109 資料E [12][13]</span>
+      </div>
+      <p class="measure">次の表および図は、教科書p.109に掲載された「各国における普通選挙の制定年」と「日本の衆議院議員選挙の変遷（抜粋）」をまとめたものである。これらをもとに下の問いに答えなさい。</p>
+
+      <figure>
+        <div class="fig-title">ロシア（1917年）は男女同時に普通選挙を制定、日本は男性（1925年）から女性（1945年）まで20年を要した</div>
+        <svg viewBox="0 0 680 320" width="100%" role="img" aria-label="各国における普通選挙の制定年（男性と女性）">
+          <!-- Gridlines -->
+          <line x1="120" y1="30" x2="120" y2="270" stroke="#D1D5DB" stroke-width="1"/>
+          <line x1="220" y1="30" x2="220" y2="270" stroke="#D1D5DB" stroke-width="1"/>
+          <line x1="320" y1="30" x2="320" y2="270" stroke="#D1D5DB" stroke-width="1"/>
+          <line x1="420" y1="30" x2="420" y2="270" stroke="#D1D5DB" stroke-width="1"/>
+          <line x1="520" y1="30" x2="520" y2="270" stroke="#D1D5DB" stroke-width="1"/>
+          <line x1="620" y1="30" x2="620" y2="270" stroke="#D1D5DB" stroke-width="1"/>
+
+          <!-- Year labels -->
+          <text x="120" y="292" font-family="IBM Plex Mono" font-size="13" fill="#4B5563" text-anchor="middle">1840</text>
+          <text x="220" y="292" font-family="IBM Plex Mono" font-size="13" fill="#4B5563" text-anchor="middle">1865</text>
+          <text x="320" y="292" font-family="IBM Plex Mono" font-size="13" fill="#4B5563" text-anchor="middle">1890</text>
+          <text x="420" y="292" font-family="IBM Plex Mono" font-size="13" fill="#4B5563" text-anchor="middle">1915</text>
+          <text x="520" y="292" font-family="IBM Plex Mono" font-size="13" fill="#4B5563" text-anchor="middle">1940</text>
+          <text x="620" y="292" font-family="IBM Plex Mono" font-size="13" fill="#4B5563" text-anchor="middle">1965</text>
+
+          <!-- Legend -->
+          <circle cx="135" cy="14" r="5" fill="#1D4ED8"/>
+          <text x="148" y="19" font-family="Noto Sans JP" font-size="13" fill="#111827">男性普通選挙</text>
+          <circle cx="265" cy="14" r="5" fill="#0F766E"/>
+          <text x="278" y="19" font-family="Noto Sans JP" font-size="13" fill="#111827">女性普通選挙（〇印は男女同年）</text>
+
+          <!-- Scale: x = 120 + (year - 1840) * 4 -->
+          <!-- France: M 1848 (152), F 1945 (540) -->
+          <text x="108" y="54" font-family="Noto Sans JP" font-size="14" fill="#111827" text-anchor="end">フランス</text>
+          <line x1="152" y1="49" x2="540" y2="49" stroke="#D1D5DB" stroke-width="2"/>
+          <circle cx="152" cy="49" r="6" fill="#1D4ED8"/>
+          <text x="152" y="38" font-family="IBM Plex Mono" font-size="13" fill="#1E3A8A" text-anchor="middle">1848</text>
+          <circle cx="540" cy="49" r="6" fill="#0F766E"/>
+          <text x="540" y="38" font-family="IBM Plex Mono" font-size="13" fill="#115E59" text-anchor="middle">1945</text>
+
+          <!-- USA: M 1870 (240), F 1920 (440) -->
+          <text x="108" y="84" font-family="Noto Sans JP" font-size="14" fill="#111827" text-anchor="end">アメリカ</text>
+          <line x1="240" y1="79" x2="440" y2="79" stroke="#D1D5DB" stroke-width="2"/>
+          <circle cx="240" cy="79" r="6" fill="#1D4ED8"/>
+          <text x="240" y="68" font-family="IBM Plex Mono" font-size="13" fill="#1E3A8A" text-anchor="middle">1870</text>
+          <circle cx="440" cy="79" r="6" fill="#0F766E"/>
+          <text x="440" y="68" font-family="IBM Plex Mono" font-size="13" fill="#115E59" text-anchor="middle">1920</text>
+
+          <!-- Germany: M 1871 (244), F 1919 (436) -->
+          <text x="108" y="114" font-family="Noto Sans JP" font-size="14" fill="#111827" text-anchor="end">ドイツ</text>
+          <line x1="244" y1="109" x2="436" y2="109" stroke="#D1D5DB" stroke-width="2"/>
+          <circle cx="244" cy="109" r="6" fill="#1D4ED8"/>
+          <text x="244" y="127" font-family="IBM Plex Mono" font-size="13" fill="#1E3A8A" text-anchor="middle">1871</text>
+          <circle cx="436" cy="109" r="6" fill="#0F766E"/>
+          <text x="436" y="127" font-family="IBM Plex Mono" font-size="13" fill="#115E59" text-anchor="middle">1919</text>
+
+          <!-- Russia: M/F 1917 (428) -->
+          <text x="108" y="149" font-family="Noto Sans JP" font-size="14" fill="#111827" text-anchor="end">ロシア</text>
+          <circle cx="428" cy="144" r="7" fill="#0F766E" stroke="#1D4ED8" stroke-width="2"/>
+          <text x="445" y="149" font-family="IBM Plex Mono" font-size="13" fill="#115E59">1917 (男女)</text>
+
+          <!-- UK: M 1918 (432), F 1928 (472) -->
+          <text x="108" y="179" font-family="Noto Sans JP" font-size="14" fill="#111827" text-anchor="end">イギリス</text>
+          <line x1="432" y1="174" x2="472" y2="174" stroke="#D1D5DB" stroke-width="2"/>
+          <circle cx="432" cy="174" r="6" fill="#1D4ED8"/>
+          <text x="415" y="179" font-family="IBM Plex Mono" font-size="13" fill="#1E3A8A" text-anchor="end">1918</text>
+          <circle cx="472" cy="174" r="6" fill="#0F766E"/>
+          <text x="485" y="179" font-family="IBM Plex Mono" font-size="13" fill="#115E59">1928</text>
+
+          <!-- Japan: M 1925 (460), F 1945 (540) -->
+          <text x="108" y="209" font-family="Noto Sans JP" font-size="14" font-weight="700" fill="#111827" text-anchor="end">日本</text>
+          <line x1="460" y1="204" x2="540" y2="204" stroke="#1E3A8A" stroke-width="2.5"/>
+          <circle cx="460" cy="204" r="6" fill="#1D4ED8"/>
+          <text x="460" y="193" font-family="IBM Plex Mono" font-size="13" font-weight="500" fill="#1E3A8A" text-anchor="middle">1925</text>
+          <circle cx="540" cy="204" r="6" fill="#0F766E"/>
+          <text x="554" y="209" font-family="IBM Plex Mono" font-size="13" font-weight="500" fill="#115E59">1945</text>
+
+          <!-- India: M/F 1949 (556) -->
+          <text x="108" y="239" font-family="Noto Sans JP" font-size="14" fill="#111827" text-anchor="end">インド</text>
+          <circle cx="556" cy="234" r="7" fill="#0F766E" stroke="#1D4ED8" stroke-width="2"/>
+          <text x="572" y="239" font-family="IBM Plex Mono" font-size="13" fill="#115E59">1949 (男女)</text>
+
+          <!-- China: M/F 1953 (572) -->
+          <text x="108" y="264" font-family="Noto Sans JP" font-size="14" fill="#111827" text-anchor="end">中国</text>
+          <circle cx="572" cy="259" r="7" fill="#0F766E" stroke="#1D4ED8" stroke-width="2"/>
+          <text x="588" y="264" font-family="IBM Plex Mono" font-size="13" fill="#115E59">1953 (男女)</text>
+        </svg>
+        <figcaption>単位：年（西暦）。出典：教科書 p.109 資料E [12]</figcaption>
+      </figure>
+
+      <div class="note-line measure">
+        <strong>日本の衆議院議員選挙の変遷（p.109 資料E [13] 抜粋）：</strong><br>
+        ・1889年公布（1890年実施）：直接国税15円以上・男子25歳以上 → 有権者45万人（全人口比1.1%）<br>
+        ・1919年（原敬内閣）：直接国税3円以上（1900年の10円以上から引き下げ）<br>
+        ・1925年（加藤高明内閣）：納税要件撤廃・男子25歳以上<br>
+        ・2015年公布（2017年実施）：制限なし・男女18歳以上 → 有権者1億609万人（全人口比83.7%）
+      </div>
+
+      <ol class="q-list measure">
+        <li class="q-item"><span class="q-no">S2-1</span><div class="q-text">図から、イギリス・ドイツ・アメリカと日本を比べたとき、男女の普通選挙の実現時期にはどのような違いがみられるか。第一次世界大戦・第二次世界大戦との関わりにふれて答えなさい。</div></li>
+        <li class="q-item"><span class="q-no">S2-2</span><div class="q-text">1919年の原敬内閣のもとで選挙人資格が引き下げられたにもかかわらず、なぜその直後もデモがくり返されたのか。本文と資料から理由を答えなさい。</div></li>
+      </ol>
+    </article>
+
+    <!-- 資料3 -->
+    <article class="doc-block">
+      <div class="doc-header">
+        <h3 class="doc-title" style="border:none; margin:0; padding:0;">資料問題 3：1920年代の日本の都市化と人々の暮らし</h3>
+        <span class="doc-source">出典：教科書 p.112 資料B [9]・資料C [10][11]</span>
+      </div>
+      <p class="measure">次の資料は、1920年代半ばの日本の標準的価格（資料B）と、東京市の人口推移（資料C）を示したものである。これらを読んで問いに答えなさい。</p>
+
+      <div class="source-quote measure">
+        <p><strong>1920年代半ばの日本の標準的価格（p.112 資料B [9]）：</strong><br>
+        白米10kg：2円〜2円50銭 ／ かけそば：10銭 ／ コーヒー：10銭 ／ カレーライス：12銭 ／ はがき：1銭5厘 ／ 映画：40銭 ／ 鉄道運賃（東京・大阪間）：5円95銭 ／ タクシー（市内均一）：1円 ／ 帝国大学授業料（年額）：120円</p>
+        <p><strong>東京市の人口の推移（p.112 資料C [11]）：</strong><br>
+        1920年：計 335万0千人（3,350千人） → 1936年：計 608万5千人（6,085千人）<br>
+        ※1932年10月に市域が拡張され「大東京」が成立した（資料C [10]）。</p>
+      </div>
+
+      <ol class="q-list measure">
+        <li class="q-item"><span class="q-no">S3-1</span><div class="q-text">1920年から1936年にかけて東京市の人口が約335万人から約608万5千人へと急増した背景には、どのような社会・都市の変化があったか。1923年のできごとや1932年の変化にふれて説明しなさい。</div></li>
+        <li class="q-item"><span class="q-no">S3-2</span><div class="q-text">資料Bの「映画（40銭）」「コーヒー（10銭）」「カレーライス（12銭）」や「白米10kg（2円〜2円50銭）」「帝国大学授業料年額（120円）」などの価格水準から、当時の都市部における大衆文化や高等教育の広がりについてどのようなことが読み取れるか。本文の記述とあわせて答えなさい。</div></li>
+      </ol>
+    </article>
+
+    <!-- 資料4 -->
+    <article class="doc-block">
+      <div class="doc-header">
+        <h3 class="doc-title" style="border:none; margin:0; padding:0;">資料問題 4：満州国の民族構成と建国の実態</h3>
+        <span class="doc-source">出典：教科書 p.126 資料C [11][12]</span>
+      </div>
+      <p class="measure">次のグラフは、1940年における満州国の各民族の人口比を示したものである。また、満州国では『五族協和図』（資料C [11]）のように民族の協和がうたわれた。これらをもとに問いに答えなさい。</p>
+
+      <figure>
+        <div class="fig-title">1940年の満州国人口は漢人が85.3%を占め、日本人は1.9%にとどまった</div>
+        <svg viewBox="0 0 680 300" width="100%" role="img" aria-label="1940年満州国の各民族の人口比">
+          <!-- Scale: max 100% = 460px (x from 140 to 600) -->
+          <line x1="140" y1="20" x2="140" y2="265" stroke="#111827" stroke-width="1"/>
+          <line x1="232" y1="20" x2="232" y2="265" stroke="#D1D5DB" stroke-width="1"/>
+          <line x1="324" y1="20" x2="324" y2="265" stroke="#D1D5DB" stroke-width="1"/>
+          <line x1="416" y1="20" x2="416" y2="265" stroke="#D1D5DB" stroke-width="1"/>
+          <line x1="508" y1="20" x2="508" y2="265" stroke="#D1D5DB" stroke-width="1"/>
+          <line x1="600" y1="20" x2="600" y2="265" stroke="#D1D5DB" stroke-width="1"/>
+
+          <!-- Axis ticks -->
+          <text x="140" y="285" font-family="IBM Plex Mono" font-size="13" fill="#4B5563" text-anchor="middle">0%</text>
+          <text x="232" y="285" font-family="IBM Plex Mono" font-size="13" fill="#4B5563" text-anchor="middle">20%</text>
+          <text x="324" y="285" font-family="IBM Plex Mono" font-size="13" fill="#4B5563" text-anchor="middle">40%</text>
+          <text x="416" y="285" font-family="IBM Plex Mono" font-size="13" fill="#4B5563" text-anchor="middle">60%</text>
+          <text x="508" y="285" font-family="IBM Plex Mono" font-size="13" fill="#4B5563" text-anchor="middle">80%</text>
+          <text x="600" y="285" font-family="IBM Plex Mono" font-size="13" fill="#4B5563" text-anchor="middle">100%</text>
+
+          <!-- Han: 85.3% -> 392.38px -->
+          <text x="128" y="48" font-family="Noto Sans JP" font-size="14" fill="#111827" text-anchor="end">漢人</text>
+          <rect x="140" y="30" width="392.4" height="24" fill="#9CA3AF"/>
+          <text x="542" y="47" font-family="IBM Plex Mono" font-size="14" fill="#111827">85.3%</text>
+
+          <!-- Manchu: 6.2% -> 28.52px -->
+          <text x="128" y="88" font-family="Noto Sans JP" font-size="14" fill="#111827" text-anchor="end">満州人</text>
+          <rect x="140" y="70" width="28.5" height="24" fill="#9CA3AF"/>
+          <text x="178" y="87" font-family="IBM Plex Mono" font-size="14" fill="#111827">6.2%</text>
+
+          <!-- Korean: 3.4% -> 15.64px -->
+          <text x="128" y="128" font-family="Noto Sans JP" font-size="14" fill="#111827" text-anchor="end">朝鮮人</text>
+          <rect x="140" y="110" width="15.6" height="24" fill="#9CA3AF"/>
+          <text x="165" y="127" font-family="IBM Plex Mono" font-size="14" fill="#111827">3.4%</text>
+
+          <!-- Mongol: 2.5% -> 11.5px -->
+          <text x="128" y="168" font-family="Noto Sans JP" font-size="14" fill="#111827" text-anchor="end">モンゴル人</text>
+          <rect x="140" y="150" width="11.5" height="24" fill="#9CA3AF"/>
+          <text x="161" y="167" font-family="IBM Plex Mono" font-size="14" fill="#111827">2.5%</text>
+
+          <!-- Japanese: 1.9% -> 8.74px (Accent focus) -->
+          <text x="128" y="208" font-family="Noto Sans JP" font-size="14" font-weight="700" fill="#1E3A8A" text-anchor="end">日本人</text>
+          <rect x="140" y="190" width="8.7" height="24" fill="#1D4ED8"/>
+          <text x="158" y="207" font-family="IBM Plex Mono" font-size="14" font-weight="500" fill="#1E3A8A">1.9%</text>
+
+          <!-- Others: 0.7% -> 3.22px -->
+          <text x="128" y="248" font-family="Noto Sans JP" font-size="14" fill="#111827" text-anchor="end">その他</text>
+          <rect x="140" y="230" width="3.2" height="24" fill="#9CA3AF"/>
+          <text x="153" y="247" font-family="IBM Plex Mono" font-size="14" fill="#111827">0.7%</text>
+        </svg>
+        <figcaption>単位：%。1940年時点の各民族人口比。出典：教科書 p.126 資料C [12]</figcaption>
+      </figure>
+
+      <ol class="q-list measure">
+        <li class="q-item"><span class="q-no">S4-1</span><div class="q-text">満州国において「五族協和」がかかげられた一方で、実際の人口比と政治的支配の実態との間にはどのような矛盾があったか。グラフの数値と本文の記述（リットン報告書の指摘を含む）をふまえて説明しなさい。</div></li>
+      </ol>
+    </article>
+
+    <!-- 資料5 -->
+    <article class="doc-block">
+      <div class="doc-header">
+        <h3 class="doc-title" style="border:none; margin:0; padding:0;">資料問題 5：日本の軍事物資の輸入先と日米開戦への経緯</h3>
+        <span class="doc-source">出典：教科書 p.131 資料B [8]・資料C [12][13]</span>
+      </div>
+      <p class="measure">次の資料は、1940年における日本の主要軍事物資（工作機械・鉄類・石油）の国別輸入額におけるアメリカの割合（資料B [8]）と、1941年の日米交渉における「ハル＝ノート」および東条英機陸相の主張（資料C [12][13]）の概要である。これらを読んで問いに答えなさい。</p>
+
+      <div class="source-quote measure">
+        <p><strong>日本の軍事物資の国別輸入額（1940年・p.131 資料B [8]）：</strong><br>
+        工作機械・鉄類・石油のいずれにおいても、アメリカからの輸入が約66〜77%を占めていた。</p>
+        <p><strong>日米交渉の推移（p.130–131 本文・資料C [12][13]）：</strong><br>
+        ・1939年7月：アメリカが日米通商航海条約の廃棄を通告。<br>
+        ・1941年7〜8月：日本軍の南部仏印進駐に対し、アメリカは在米日本資産を凍結し、対日石油輸出禁止を決定。<br>
+        ・1941年10月14日（近衛内閣の閣議）：東条英機陸相が、中国からの全面撤兵などを求めるアメリカの要求に応じることはできないとして開戦を主張。<br>
+        ・1941年11月26日：アメリカから「ハル＝ノート」が提示され、東条英機内閣は妥協の余地はないとみて開戦を最終的に決定した。</p>
+      </div>
+
+      <ol class="q-list measure">
+        <li class="q-item"><span class="q-no">S5-1</span><div class="q-text">アメリカによる在米日本資産の凍結や石油輸出禁止が、日本にとってきわめて大きな打撃となったのはなぜか。1940年の輸入データと日中戦争の継続にふれて説明しなさい。</div></li>
+        <li class="q-item"><span class="q-no">S5-2</span><div class="q-text">日米交渉が決裂し、日本がアメリカ・イギリスとの開戦を最終的に決定するに至った対立の核心（アメリカ側の要求と日本側の譲れない点）は何であったか説明しなさい。</div></li>
+      </ol>
+    </article>
+  </section>
+
+  <!-- SECTION 5B: 正誤組み合わせ問題 30問 -->
+  <section id="quiz-xy" class="sec page-break">
+    <div class="sec-head">
+      <h2>第4問：正誤組み合わせ問題（全30問）</h2>
+      <p>それぞれの問題について、文Xと文Yの正誤の組み合わせとして正しいものを、次の1〜4から1つ選びなさい。</p>
+    </div>
+
+    <div class="note-line measure">
+      <strong>選択肢（全問共通）：</strong>
+      <strong>1</strong>：X 正・Y 正 ／
+      <strong>2</strong>：X 正・Y 誤 ／
+      <strong>3</strong>：X 誤・Y 正 ／
+      <strong>4</strong>：X 誤・Y 誤
+    </div>
+
+    <div class="q-grid">
+      <ol class="q-list">
+        <li class="q-item"><span class="q-no">P01</span><div class="q-text"><strong>X：</strong>第一次世界大戦後、イギリス・ドイツ・アメリカでは女性に参政権が付与され、性別を問わず平等な普通選挙が実現した。<br><strong>Y：</strong>1904年に国際女性参政権同盟が成立した際、フランスとドイツではすでに男性普通選挙が実現していたが、アメリカではまだ実現していなかった。<span class="q-meta">範囲：p.107・109</span></div></li>
+        <li class="q-item"><span class="q-no">P02</span><div class="q-text"><strong>X：</strong>日比谷焼打ち事件のあと、旧長州藩出身の陸軍軍人である桂太郎が第3次内閣を組織し、立憲政友会と協力して第1次護憲運動を乗り切った。<br><strong>Y：</strong>1916年に政治学者の吉野作造がとなえた民本主義は、民衆の意思にもとづいて民衆のために政治をおこなうことを主張した。<span class="q-meta">範囲：p.107–108</span></div></li>
+        <li class="q-item"><span class="q-no">P03</span><div class="q-text"><strong>X：</strong>1918年の米騒動により寺内正毅内閣が退陣したあと、立憲政友会総裁の原敬が衆議院議員としてはじめて首相に選ばれた。<br><strong>Y：</strong>原敬内閣は選挙人資格を直接国税10円以上から3円以上に引き下げるとともに、1924年の第2次護憲運動を経て男性普通選挙を実現させた。<span class="q-meta">範囲：p.108</span></div></li>
+        <li class="q-item"><span class="q-no">P04</span><div class="q-text"><strong>X：</strong>1924年の第1次加藤高明内閣以後、1932年の五・一五事件による犬養毅内閣の崩壊まで、立憲政友会と憲政会（のち立憲民政党）の二大政党が交代で政権を担当した。<br><strong>Y：</strong>この約8年間の政党内閣では、首相は衆議院の多数党から議会の指名によって選ばれ、内閣は議会に対して直接責任を負っていた。<span class="q-meta">範囲：p.108</span></div></li>
+        <li class="q-item"><span class="q-no">P05</span><div class="q-text"><strong>X：</strong>1925年に制定された治安維持法は、天皇制の廃止や私有財産制度の否認を目的とする結社を取り締まった。<br><strong>Y：</strong>1920年に平塚らいてうや市川房枝らが結成した新婦人協会は、女性の政治集会への参加を禁じた治安警察法の条文の廃止を求め、1922年にこれを実現させた。<span class="q-meta">範囲：p.108–109</span></div></li>
+        <li class="q-item"><span class="q-no">P06</span><div class="q-text"><strong>X：</strong>1911年に平塚らいてうらが青鞜社を結成したとき、1898年制定の民法は男性の家長（戸主）に強大な権限を与えていた。<br><strong>Y：</strong>1922年に創立された全国水平社は、政府による上からの保護政策によって差別からの解放をめざした組織である。<span class="q-meta">範囲：p.109</span></div></li>
+        <li class="q-item"><span class="q-no">P07</span><div class="q-text"><strong>X：</strong>19世紀末から1920年代のアメリカでは、大量生産方式によって低価格の工業製品が登場したものの、自動車や家庭電化製品の普及は第二次世界大戦後まで進まなかった。<br><strong>Y：</strong>アメリカの都市では、専門職や事務職、販売員などに従事する新たな中産階級（新中間層）が減少したため、労働者への消費文化の広がりが停滞した。<span class="q-meta">範囲：p.111</span></div></li>
+        <li class="q-item"><span class="q-no">P08</span><div class="q-text"><strong>X：</strong>1923年の関東大震災の混乱のなか、「朝鮮人が暴動をおこした」という流言が広がり、軍隊・警察や自警団の手によって多くの朝鮮人や中国人が殺害された。<br><strong>Y：</strong>日本では1925年に東京・大阪・名古屋でラジオ放送が始まり、1924年以降は国産映画の上映本数がアメリカ映画を上まわるようになった。<span class="q-meta">範囲：p.112–113</span></div></li>
+        <li class="q-item"><span class="q-no">P09</span><div class="q-text"><strong>X：</strong>20世紀初めに東京や大阪で生まれた百貨店は、当初から庶民向けの日用品や雑貨を中心に販売し、のちに呉服も扱うようになった。<br><strong>Y：</strong>1918年に制定された大学令によって私立や単科の大学が増設され、また1920年には義務教育の就学率が99%をこえた。<span class="q-meta">範囲：p.112–113</span></div></li>
+        <li class="q-item"><span class="q-no">P10</span><div class="q-text"><strong>X：</strong>1929年10月24日にニューヨーク株式市場（ウォール街）で株価が大暴落した背景には、農業の好況による過剰投資と、外国資金の引き揚げがあった。<br><strong>Y：</strong>アメリカの恐慌は海外に波及しなかったため、アメリカに集中していた日本の生糸輸出は1930年以降も順調に拡大した。<span class="q-meta">範囲：p.117</span></div></li>
+        <li class="q-item"><span class="q-no">P11</span><div class="q-text"><strong>X：</strong>1930年にアメリカが高関税政策をとったことに対抗し、イギリスがイギリス連邦内の関税を下げて連邦外に高関税をかけるなどしたため、世界経済のブロック化をまねいた。<br><strong>Y：</strong>1931年にフーヴァー大統領が出した賠償金・戦債支払いの1年間停止（フーヴァー＝モラトリアム）は、世界恐慌の収束に大きな効果を上げた。<span class="q-meta">範囲：p.117</span></div></li>
+        <li class="q-item"><span class="q-no">P12</span><div class="q-text"><strong>X：</strong>1933年に政権についたフランクリン＝ローズヴェルト大統領のニューディールは、自由主義を堅持して政府の市場介入を極力控える政策であった。<br><strong>Y：</strong>1935年以降、アメリカ議会は孤立主義的な世論を背景に中立法を制定し、交戦国に対する武器輸出や借款を禁止した。<span class="q-meta">範囲：p.117–118</span></div></li>
+        <li class="q-item"><span class="q-no">P13</span><div class="q-text"><strong>X：</strong>1930年1月、浜口雄幸内閣はデフレ不況を避けるために新平価による金輸出解禁を実施した。<br><strong>Y：</strong>金輸出解禁にともなう円安によって日本の輸出は大きく増加したものの、国際市場の混乱で正貨が国内に滞留し、インフレが深刻化した。<span class="q-meta">範囲：p.118</span></div></li>
+        <li class="q-item"><span class="q-no">P14</span><div class="q-text"><strong>X：</strong>1931年12月に成立した犬養毅内閣の高橋是清蔵相は、金輸出再禁止をおこなって金本位制から離脱し、管理通貨制度へ移行させた。<br><strong>Y：</strong>高橋是清は赤字国債の発行によって軍事費や補助金、農村救済事業費を捻出する積極財政に転換し、1933年頃に日本は主要国にさきがけて恐慌から立ち直った。<span class="q-meta">範囲：p.119</span></div></li>
+        <li class="q-item"><span class="q-no">P15</span><div class="q-text"><strong>X：</strong>高橋是清の政策による円安のもと、合理化を進めていた日本の産業は、生糸を中心に輸出を大きくのばした。<br><strong>Y：</strong>日本では1938年に、重化学工業が軽工業を抜いて工業生産額全体の過半を占めるに至った。<span class="q-meta">範囲：p.119</span></div></li>
+      </ol>
+
+      <ol class="q-list">
+        <li class="q-item"><span class="q-no">P16</span><div class="q-text"><strong>X：</strong>イタリアは第一次世界大戦の敗戦国であったためパリ講和会議で領土を失い、その不満を背景にムッソリーニがファシスト党を組織した。<br><strong>Y：</strong>1922年のローマ進軍を機に政権を掌握したムッソリーニは、直後の1922年中にファシスト党による一党独裁体制を成立させた。<span class="q-meta">範囲：p.121</span></div></li>
+        <li class="q-item"><span class="q-no">P17</span><div class="q-text"><strong>X：</strong>1932年のドイツ総選挙で第1党となったナチ党は、共産党の進出を懸念する保守派や産業界の協力を得て、1933年にヒトラー内閣を樹立した。<br><strong>Y：</strong>ヒトラーは全権委任法を成立させてナチ党以外の政党を解散させ、大規模な公共事業や軍需工業の拡張によって失業者を減らした。<span class="q-meta">範囲：p.121</span></div></li>
+        <li class="q-item"><span class="q-no">P18</span><div class="q-text"><strong>X：</strong>1933年にドイツは国際連盟から脱退し、1935年には再軍備宣言と徴兵制の復活をおこない、1936年にはロカルノ条約を破棄してラインラントに軍隊を進駐させた。<br><strong>Y：</strong>1935年にイタリアがエチオピアに侵攻して翌年併合した際、国際連盟はイタリアに対して軍事制裁をおこない、イタリアを撤退させた。<span class="q-meta">範囲：p.122</span></div></li>
+        <li class="q-item"><span class="q-no">P19</span><div class="q-text"><strong>X：</strong>1934年に国際連盟から脱退したソ連は、1935年にコミンテルンを通じて、ファシズムに反対するすべての勢力と協力する人民戦線戦術を提唱した。<br><strong>Y：</strong>1936年に始まったスペイン内戦では、イギリス・フランスが人民戦線政府側を軍事的に支援した一方、ソ連は不干渉政策をとった。<span class="q-meta">範囲：p.122–123</span></div></li>
+        <li class="q-item"><span class="q-no">P20</span><div class="q-text"><strong>X：</strong>1936年に結ばれた日独防共協定に、1937年スペインのフランコ政権が加わって3国の枢軸陣営が成立した。<br><strong>Y：</strong>1938年のミュンヘン会談でズデーテン地方の割譲を認めさせたイギリス首相チェンバレンの宥和政策は、翌年のヒトラーのチェコ占領により完全に失敗に終わった。<span class="q-meta">範囲：p.123</span></div></li>
+        <li class="q-item"><span class="q-no">P21</span><div class="q-text"><strong>X：</strong>1924年に始まった第1次国共合作では、ソ連やコミンテルンの援助を得た孫文の中国国民党と中国共産党が協力し、孫文の死後は蒋介石が北伐を展開した。<br><strong>Y：</strong>1927年に蒋介石は北京や上海を占領したあと、共産党と協力して南京国民政府を成立させた。<span class="q-meta">範囲：p.125</span></div></li>
+        <li class="q-item"><span class="q-no">P22</span><div class="q-text"><strong>X：</strong>1928年に日本の関東軍が張作霖を列車爆破で殺害したあと、あとを継いだ張学良が国民政府に帰属したことで、南京国民政府は形式的に中国全土を統一した。<br><strong>Y：</strong>南京国民政府は不平等条約の改正につとめて関税自主権を獲得し、貨幣制度の統一も進めた。<span class="q-meta">範囲：p.125</span></div></li>
+        <li class="q-item"><span class="q-no">P23</span><div class="q-text"><strong>X：</strong>1930年、浜口雄幸内閣が海軍の強い賛成を得てロンドン海軍軍縮条約を結ぶと、陸軍がこれに激しく反発した。<br><strong>Y：</strong>1931年の満州事変の際、第2次若槻礼次郎内閣は関東軍の行動を積極的に支持して戦線を拡大させた。<span class="q-meta">範囲：p.126</span></div></li>
+        <li class="q-item"><span class="q-no">P24</span><div class="q-text"><strong>X：</strong>1932年の五・一五事件では陸軍青年将校らが犬養毅首相を射殺し、その後の斎藤実内閣はリットン報告書を受け入れて満州国の承認を見送った。<br><strong>Y：</strong>1936年の二・二六事件は陸軍青年将校らが起こした反乱であり、反乱自体は鎮圧されたものの、これ以後陸軍は政治的主導権を握り首相の任命も左右するようになった。<span class="q-meta">範囲：p.126</span></div></li>
+        <li class="q-item"><span class="q-no">P25</span><div class="q-text"><strong>X：</strong>1937年7月の盧溝橋事件のあと、第1次近衛文麿内閣は1938年1月に「国民政府を対手とせず」と声明して外交交渉の道を閉ざし、同年末には「東亜新秩序」の建設を声明した。<br><strong>Y：</strong>1940年に日本が南京に新たな国民政府をつくらせた際、これに応じた汪兆銘は中国共産党の要人であった。<span class="q-meta">範囲：p.127</span></div></li>
+        <li class="q-item"><span class="q-no">P26</span><div class="q-text"><strong>X：</strong>1939年9月にドイツ軍がポーランドに侵攻すると、イギリスとフランスはミュンヘン会談にならって不干渉の立場をとった。<br><strong>Y：</strong>1939年にソ連がフィンランドに侵攻した際、すでに国際連盟から脱退していたソ連に対して連盟は経済制裁をおこなった。<span class="q-meta">範囲：p.129</span></div></li>
+        <li class="q-item"><span class="q-no">P27</span><div class="q-text"><strong>X：</strong>1940年6月にフランスが降伏すると、フランスの北西部はドイツ軍が占領し、南部はドイツに協力するヴィシー政府が統治したが、ド＝ゴール将軍はロンドンで自由フランス政府を組織した。<br><strong>Y：</strong>1941年3月にアメリカで成立した武器貸与法は、従来の中立法を改めてイギリスなど反ファシズム諸国に大量の武器を提供するものであった。<span class="q-meta">範囲：p.129–130</span></div></li>
+        <li class="q-item"><span class="q-no">P28</span><div class="q-text"><strong>X：</strong>1941年4月に日本とソ連は日ソ中立条約を結んだが、同年6月にはドイツが独ソ不可侵条約を破ってソ連に侵攻し、独ソ戦が始まった。<br><strong>Y：</strong>1941年8月にアメリカとイギリスが公表した大西洋憲章は、1942年1月の連合国共同宣言によって26カ国から戦後構想の原則として確認された。<span class="q-meta">範囲：p.130–131</span></div></li>
+        <li class="q-item"><span class="q-no">P29</span><div class="q-text"><strong>X：</strong>1942年6月のミッドウェー海戦で日本はアメリカに勝利したものの、翌年以降、連合国軍の反攻を受けて劣勢となった。<br><strong>Y：</strong>1943年7月に連合国軍がシチリア島に上陸するとムッソリーニは失脚したが、イタリア新政府はドイツとともに1945年まで抗戦を続けた。<span class="q-meta">範囲：p.132</span></div></li>
+        <li class="q-item"><span class="q-no">P30</span><div class="q-text"><strong>X：</strong>1943年11月のカイロ会談では、米・英・ソの首脳が連合国軍の北フランス上陸作戦を協議した。<br><strong>Y：</strong>1945年2月のヤルタ会談では、ソ連が南樺太と千島列島の獲得を条件に対日参戦することに秘密裏に合意した。<span class="q-meta">範囲：p.132–133</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- SECTION 5C: 出来事時系列並べ替え問題 10問 -->
+  <section id="quiz-order" class="sec page-break">
+    <div class="sec-head">
+      <h2>第5問：出来事時系列並べ替え問題（全10問）</h2>
+      <p>それぞれの問題に示されたア〜ウの3つの出来事を、おこった年代が古い順に並べ替えなさい。</p>
+    </div>
+
+    <div class="q-grid">
+      <ol class="q-list">
+        <li class="q-item"><span class="q-no">T01</span><div class="q-text">ア：青鞜社が結成される<br>イ：吉野作造が「民本主義」をとなえる<br>ウ：米騒動がおこる<span class="q-meta">範囲：p.108–109</span></div></li>
+        <li class="q-item"><span class="q-no">T02</span><div class="q-text">ア：関東大震災がおこる<br>イ：東京・大阪・名古屋でラジオ放送が始まる<br>ウ：全国水平社が創立される<span class="q-meta">範囲：p.109・112–113</span></div></li>
+        <li class="q-item"><span class="q-no">T03</span><div class="q-text">ア：ニューヨーク株式市場で株価が大暴落する<br>イ：イタリアでムッソリーニがローマ進軍をおこなう<br>ウ：高橋是清蔵相が金輸出再禁止をおこなう<span class="q-meta">範囲：p.117・119・121</span></div></li>
+        <li class="q-item"><span class="q-no">T04</span><div class="q-text">ア：浜口雄幸内閣が旧平価による金輸出解禁を断行する<br>イ：蒋介石が南京国民政府を成立させる<br>ウ：五・一五事件で犬養毅首相が射殺される<span class="q-meta">範囲：p.118・125–126</span></div></li>
+        <li class="q-item"><span class="q-no">T05</span><div class="q-text">ア：ドイツでヒトラー内閣が樹立され、アメリカでローズヴェルトが政権につく<br>イ：コミンテルンが人民戦線戦術を提唱する<br>ウ：関東軍が柳条湖事件をおこし満州事変が始まる<span class="q-meta">範囲：p.117・121–122・126</span></div></li>
+      </ol>
+
+      <ol class="q-list">
+        <li class="q-item"><span class="q-no">T06</span><div class="q-text">ア：ミュンヘン会談が開かれる<br>イ：二・二六事件がおこる<br>ウ：盧溝橋事件がおこり日中戦争が始まる<span class="q-meta">範囲：p.123・126–127</span></div></li>
+        <li class="q-item"><span class="q-no">T07</span><div class="q-text">ア：フランスが降伏し、ド＝ゴールが自由フランス政府を組織する<br>イ：ドイツとソ連が独ソ不可侵条約を結ぶ<br>ウ：日本が北部仏印に軍を進め、日独伊三国同盟を結ぶ<span class="q-meta">範囲：p.129–130</span></div></li>
+        <li class="q-item"><span class="q-no">T08</span><div class="q-text">ア：アメリカとイギリスが大西洋憲章を公表する<br>イ：アメリカで武器貸与法が成立する<br>ウ：日本がマレー半島とハワイを奇襲し、太平洋戦争が始まる<span class="q-meta">範囲：p.130–131</span></div></li>
+        <li class="q-item"><span class="q-no">T09</span><div class="q-text">ア：連合国軍がノルマンディー地方に上陸する<br>イ：日本がミッドウェー海戦でアメリカに大敗する<br>ウ：米・英・中の首脳がカイロ宣言を発表する<span class="q-meta">範囲：p.132</span></div></li>
+        <li class="q-item"><span class="q-no">T10</span><div class="q-text">ア：米・英・ソの首脳がヤルタ会談を開く<br>イ：日本がポツダム宣言を受諾する<br>ウ：ドイツが無条件降伏する<span class="q-meta">範囲：p.133</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- SECTION 6: 解答・解説 -->
+  <section id="answers" class="sec page-break">
+    <div class="sec-head">
+      <h2>解答・解説</h2>
+      <p>すべて教科書p.106〜133の記述に準拠しています。</p>
+    </div>
+
+    <h3>第1問：語句問題 解答（50問）</h3>
+    <div class="ans-grid">
+      <div class="ans-item"><span class="q-no">Q01</span><div><span class="ans-term">女性参政権運動</span><span class="ans-ref">p.107</span></div></div>
+      <div class="ans-item"><span class="q-no">Q02</span><div><span class="ans-term">日比谷焼打ち事件</span><span class="ans-ref">p.107</span></div></div>
+      <div class="ans-item"><span class="q-no">Q03</span><div><span class="ans-term">憲政擁護運動（第1次護憲運動）</span><span class="ans-ref">p.107</span></div></div>
+      <div class="ans-item"><span class="q-no">Q04</span><div><span class="ans-term">大正政変</span><span class="ans-ref">p.108</span></div></div>
+      <div class="ans-item"><span class="q-no">Q05</span><div><span class="ans-term">ア：民本主義 ／ 人物：吉野作造</span><span class="ans-ref">p.108</span></div></div>
+      <div class="ans-item"><span class="q-no">Q06</span><div><span class="ans-term">米騒動</span><span class="ans-ref">p.108</span></div></div>
+      <div class="ans-item"><span class="q-no">Q07</span><div><span class="ans-term">原敬</span><span class="ans-ref">p.108</span></div></div>
+      <div class="ans-item"><span class="q-no">Q08</span><div><span class="ans-term">加藤高明</span><span class="ans-ref">p.108</span></div></div>
+      <div class="ans-item"><span class="q-no">Q09</span><div><span class="ans-term">大逆事件</span><span class="ans-ref">p.108</span></div></div>
+      <div class="ans-item"><span class="q-no">Q10</span><div><span class="ans-term">日本共産党</span><span class="ans-ref">p.108</span></div></div>
+      <div class="ans-item"><span class="q-no">Q11</span><div><span class="ans-term">治安維持法</span><span class="ans-ref">p.108</span></div></div>
+      <div class="ans-item"><span class="q-no">Q12</span><div><span class="ans-term">ア：青鞜社 ／ 人物：平塚らいてう</span><span class="ans-ref">p.109</span></div></div>
+      <div class="ans-item"><span class="q-no">Q13</span><div><span class="ans-term">ア：市川房枝 ／ 団体：新婦人協会</span><span class="ans-ref">p.109</span></div></div>
+      <div class="ans-item"><span class="q-no">Q14</span><div><span class="ans-term">全国水平社</span><span class="ans-ref">p.109</span></div></div>
+      <div class="ans-item"><span class="q-no">Q15</span><div><span class="ans-term">大衆消費社会</span><span class="ans-ref">p.111</span></div></div>
+      <div class="ans-item"><span class="q-no">Q16</span><div><span class="ans-term">中産階級（新中間層）</span><span class="ans-ref">p.111–112</span></div></div>
+      <div class="ans-item"><span class="q-no">Q17</span><div><span class="ans-term">職業婦人</span><span class="ans-ref">p.112</span></div></div>
+      <div class="ans-item"><span class="q-no">Q18</span><div><span class="ans-term">関東大震災</span><span class="ans-ref">p.112</span></div></div>
+      <div class="ans-item"><span class="q-no">Q19</span><div><span class="ans-term">百貨店</span><span class="ans-ref">p.112</span></div></div>
+      <div class="ans-item"><span class="q-no">Q20</span><div><span class="ans-term">ラジオ放送</span><span class="ans-ref">p.113</span></div></div>
+      <div class="ans-item"><span class="q-no">Q21</span><div><span class="ans-term">小林多喜二</span><span class="ans-ref">p.113</span></div></div>
+      <div class="ans-item"><span class="q-no">Q22</span><div><span class="ans-term">恐慌（大恐慌）</span><span class="ans-ref">p.117</span></div></div>
+      <div class="ans-item"><span class="q-no">Q23</span><div><span class="ans-term">（世界経済の）ブロック化</span><span class="ans-ref">p.117</span></div></div>
+      <div class="ans-item"><span class="q-no">Q24</span><div><span class="ans-term">フーヴァー（＝モラトリアム）</span><span class="ans-ref">p.117</span></div></div>
+      <div class="ans-item"><span class="q-no">Q25</span><div><span class="ans-term">ア：フランクリン＝ローズヴェルト ／ 政策：ニューディール</span><span class="ans-ref">p.117</span></div></div>
+      <div class="ans-item"><span class="q-no">Q26</span><div><span class="ans-term">テネシー川流域開発公社（TVA）</span><span class="ans-ref">p.118</span></div></div>
+      <div class="ans-item"><span class="q-no">Q27</span><div><span class="ans-term">ワグナー法</span><span class="ans-ref">p.118</span></div></div>
+      <div class="ans-item"><span class="q-no">Q28</span><div><span class="ans-term">中立法</span><span class="ans-ref">p.118</span></div></div>
+      <div class="ans-item"><span class="q-no">Q29</span><div><span class="ans-term">ア：金輸出解禁 ／ イ：昭和恐慌</span><span class="ans-ref">p.118</span></div></div>
+      <div class="ans-item"><span class="q-no">Q30</span><div><span class="ans-term">ア：金輸出再禁止 ／ イ：管理通貨制度 ／ 人物：高橋是清</span><span class="ans-ref">p.119</span></div></div>
+      <div class="ans-item"><span class="q-no">Q31</span><div><span class="ans-term">積極財政</span><span class="ans-ref">p.119</span></div></div>
+      <div class="ans-item"><span class="q-no">Q32</span><div><span class="ans-term">ア：ムッソリーニ ／ 行動：ローマ進軍</span><span class="ans-ref">p.121</span></div></div>
+      <div class="ans-item"><span class="q-no">Q33</span><div><span class="ans-term">ア：ナチ党 ／ 人物：ヒトラー</span><span class="ans-ref">p.121</span></div></div>
+      <div class="ans-item"><span class="q-no">Q34</span><div><span class="ans-term">全権委任法</span><span class="ans-ref">p.121</span></div></div>
+      <div class="ans-item"><span class="q-no">Q35</span><div><span class="ans-term">全体主義</span><span class="ans-ref">p.122</span></div></div>
+      <div class="ans-item"><span class="q-no">Q36</span><div><span class="ans-term">人民戦線（人民戦線戦術）</span><span class="ans-ref">p.122</span></div></div>
+      <div class="ans-item"><span class="q-no">Q37</span><div><span class="ans-term">ア：フランコ ／ 内戦：スペイン内戦</span><span class="ans-ref">p.123</span></div></div>
+      <div class="ans-item"><span class="q-no">Q38</span><div><span class="ans-term">日独伊防共協定</span><span class="ans-ref">p.123</span></div></div>
+      <div class="ans-item"><span class="q-no">Q39</span><div><span class="ans-term">ミュンヘン会談</span><span class="ans-ref">p.123</span></div></div>
+      <div class="ans-item"><span class="q-no">Q40</span><div><span class="ans-term">独ソ不可侵条約</span><span class="ans-ref">p.123・129</span></div></div>
+      <div class="ans-item"><span class="q-no">Q41</span><div><span class="ans-term">第1次国共合作</span><span class="ans-ref">p.125</span></div></div>
+      <div class="ans-item"><span class="q-no">Q42</span><div><span class="ans-term">ア：北伐 ／ イ：南京国民政府 ／ 人物：蒋介石</span><span class="ans-ref">p.125</span></div></div>
+      <div class="ans-item"><span class="q-no">Q43</span><div><span class="ans-term">ロンドン海軍軍縮条約</span><span class="ans-ref">p.126</span></div></div>
+      <div class="ans-item"><span class="q-no">Q44</span><div><span class="ans-term">ア：関東軍 ／ イ：柳条湖事件 ／ ウ：満州事変</span><span class="ans-ref">p.126</span></div></div>
+      <div class="ans-item"><span class="q-no">Q45</span><div><span class="ans-term">ア：溥儀 ／ 国家：満州国</span><span class="ans-ref">p.126</span></div></div>
+      <div class="ans-item"><span class="q-no">Q46</span><div><span class="ans-term">ア：五・一五事件 ／ イ：二・二六事件</span><span class="ans-ref">p.126</span></div></div>
+      <div class="ans-item"><span class="q-no">Q47</span><div><span class="ans-term">ア：日中戦争 ／ 発端：盧溝橋事件</span><span class="ans-ref">p.127</span></div></div>
+      <div class="ans-item"><span class="q-no">Q48</span><div><span class="ans-term">ア：ド＝ゴール ／ イ：チャーチル</span><span class="ans-ref">p.129</span></div></div>
+      <div class="ans-item"><span class="q-no">Q49</span><div><span class="ans-term">ア：大西洋憲章 ／ イ：連合国共同宣言</span><span class="ans-ref">p.131</span></div></div>
+      <div class="ans-item"><span class="q-no">Q50</span><div><span class="ans-term">ア：カイロ宣言 ／ イ：ヤルタ会談 ／ ウ：ポツダム宣言</span><span class="ans-ref">p.132–133</span></div></div>
+    </div>
+
+    <h3>第2問：文章記述問題 解答・解説（20問）</h3>
+    <div class="measure">
+      <div class="essay-ans-item"><span class="q-no">D01</span><div><strong>解答例：</strong>第一次世界大戦が総力戦となり、軍隊に動員された男性にかわって女性が軍事産業などに動員され、戦争の継続を支えたため。<div class="ans-point">ポイント：「総力戦」「男性のかわりに女性が軍事産業などに動員」「戦争継続を支えた」（p.107）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D02</span><div><strong>解答例：</strong>工業化の進展や義務教育の普及、徴兵制などを背景に、選挙権のない下層の男性労働者が中心となっておきた。<div class="ans-point">ポイント：「工業化・義務教育・徴兵制」「選挙権のない下層の男性労働者」（p.107）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D03</span><div><strong>解答例：</strong>当時も首相は元老の推薦で決まり、内閣は議会に責任を負わなかった点で、議院内閣制とは異なっていた。<div class="ans-point">ポイント：「首相は元老の推薦」「内閣は議会に責任を負わない」（p.108）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D04</span><div><strong>解答例：</strong>工業化の進展による労働者の増加とロシア革命の影響により労働争議や小作争議が頻発した。政府は労働者の保護などの社会政策をおこなう一方、治安維持法を制定して取り締まった。<div class="ans-point">ポイント：理由「労働者増加・ロシア革命の影響」／対応「社会政策」と「治安維持法での取り締まり」（p.108）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D05</span><div><strong>解答例：</strong>女性の生きる道は結婚して母になることだけではないとして女性の解放を訴え、新婦人協会では女性の参政権と、女性の政治集会への参加を禁じた治安警察法の条文の廃止を求めた。<div class="ans-point">ポイント：「結婚・母になることだけではない（女性解放）」「参政権」「治安警察法の条文廃止」（p.109）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D06</span><div><strong>解答例：</strong>価格の低下と初等教育の普及による識字率の向上により発行数がのびた。マスメディアは商品の広告の場となるとともに、大衆の世論に強い影響を与えたため、各国の政府が宣伝や広報をさかんにおこなうようになった。<div class="ans-point">ポイント：「価格低下・識字率向上」「広告の場」「世論への影響と政府の宣伝・広報」（p.111）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D07</span><div><strong>解答例：</strong>「朝鮮人が暴動をおこした」という流言が広がり、軍隊・警察や住民が組織した自警団の手によって、多くの朝鮮人や中国人が殺害された。<div class="ans-point">ポイント：「朝鮮人が暴動をおこした」という流言／「軍隊・警察・自警団による朝鮮人・中国人の殺害」（p.112）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D08</span><div><strong>解答例：</strong>農業不況により農民の購買力が低下していたことと、最大の経済大国となっていたアメリカに集中した資金が株式への投機に使われていたこと。<div class="ans-point">ポイント：「農民の購買力低下（農業不況）」「集中した資金の株式投機」（p.117）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D09</span><div><strong>解答例：</strong>アメリカが海外に投資していた資金を引き揚げたことでヨーロッパ諸国に波及し、またアメリカに集中していた日本の生糸の輸出が急激に縮小したことで日本の経済状況が悪化した。<div class="ans-point">ポイント：「海外投資資金の引き揚げ（欧州）」「生糸輸出の縮小（日本）」（p.117）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D10</span><div><strong>解答例：</strong>自由主義と決別して政府が恒常的に市場と経済に関与するようになり、ワグナー法で労働者の団結権・団体交渉権を認め、年金・失業保険・生活保護の制度を整備して福祉国家の道を歩み始めた。<div class="ans-point">ポイント：「政府の恒常的関与」「ワグナー法（団結権・団体交渉権）」「福祉国家の制度整備」（p.117–118）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D11</span><div><strong>解答例：</strong>農業恐慌は農産物価格の下落に生糸輸出の激減と繭価の暴落が加わったためにおきた。財閥への批判は、金の輸出再禁止を予想して円売り・ドル買いを進めて為替差益を蓄積したことで強まった。<div class="ans-point">ポイント：「生糸輸出激減・繭価暴落」「円売り・ドル買いによる為替差益の蓄積」（p.118）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D12</span><div><strong>解答例：</strong>農村での公共土木事業や立て直しの効果は限定的であり、社会の不安定化が続いてテロの温床にもなった。<div class="ans-point">ポイント：「農村での効果は限定的」「社会の不安定化・テロの温床」（p.119）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D13</span><div><strong>解答例：</strong>戦勝国でありながらパリ講和会議で領土要求が満たされず、国内では困窮する労働者や農民の運動が激しくなったなか、これに暴力で対抗しようとして産業界からの支持をのばしたため。<div class="ans-point">ポイント：「領土要求の不満」「労働者・農民運動の激化」「暴力での対抗と産業界の支持」（p.121）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D14</span><div><strong>解答例：</strong>1930年代に台頭した軍部に独裁的権力はなかったものの、思想の弾圧や経済の統制がおこなわれ、さらに日本がドイツ・イタリアに接近したため。<div class="ans-point">ポイント：「独裁的権力はなかったが思想弾圧・経済統制を実施」「ドイツ・イタリアへの接近」（p.122）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D15</span><div><strong>解答例：</strong>イギリス・フランスは不干渉政策をとった一方、フランコ側をドイツ・イタリアが軍事的に支援し、人民戦線政府側をソ連や各国の国際義勇軍が支援したため。<div class="ans-point">ポイント：「英仏の不干渉」「独伊のフランコ側支援」「ソ連・国際義勇軍の人民戦線側支援」（p.123）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D16</span><div><strong>解答例：</strong>イギリス・フランスがドイツをソ連攻撃に利用しているとの不信感を抱いたため、またドイツの行動を利用して旧ロシア帝国領の回復をねらっていたため。<div class="ans-point">ポイント：「英仏への不信感」「旧ロシア帝国領の回復のねらい」（p.123・129）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D17</span><div><strong>解答例：</strong>1933年に国際連盟がリットン報告書にもとづき、中国の主権のもとで満州に自治政権をつくり、日本軍は撤退するよう求める勧告案を採択したことに日本が唯一反対したため。<div class="ans-point">ポイント：「リットン報告書」「中国の主権下での自治政権」「日本軍の撤退勧告」（p.126）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D18</span><div><strong>解答例：</strong>張学良が蒋介石を捕らえて内戦停止を説得した西安事件を機に共産党への弾圧がやみ、統一戦線が成立した。一方、近衛内閣は1938年1月に「国民政府を対手とせず」と声明して外交交渉の道を閉ざした。<div class="ans-point">ポイント：「西安事件」「『国民政府を対手とせず』の声明」（p.127）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D19</span><div><strong>解答例：</strong>ドイツに敗れた国々が東南アジアにもつ植民地を勢力下において軍事用物資を獲得するとともに、援蒋ルートを断つため。<div class="ans-point">ポイント：「東南アジア植民地からの軍事用物資獲得」「援蒋ルートの遮断」（p.130）</div></div></div>
+      <div class="essay-ans-item"><span class="q-no">D20</span><div><strong>解答例：</strong>鈴木貫太郎首相が宣言を「黙殺」すると発表したため、アメリカは広島・長崎に原子爆弾を投下し、ソ連は日ソ中立条約を無視して対日参戦した。その後、昭和天皇の意向により8月14日に受諾した。<div class="ans-point">ポイント：「『黙殺』の発表」「米の原爆投下（広島・長崎）」「ソ連の参戦」「昭和天皇の意向で受諾」（p.133）</div></div></div>
+    </div>
+
+    <h3>第3問：資料読解問題 解答・解説（5問）</h3>
+    <div class="measure">
+      <div class="essay-ans-item"><span class="q-no">S1-1</span><div><strong>解答例：</strong>第一次世界大戦が総力戦となり、多くの男性が軍隊に動員されたため、そのかわりとして女性が労働力を担う必要があったから。<span class="ans-ref">p.107</span></div></div>
+      <div class="essay-ans-item"><span class="q-no">S1-2</span><div><strong>解答例：</strong>就業の必要がない女性や、他の職に移れる女性、故郷で生活できる女性、教育課程に戻れる未成年など、生活への影響が比較的小さい層から順に解雇するよう配慮している。大戦後に復員してきた男性に職を戻すことが目的であったと読み取れる。<span class="ans-ref">p.107 資料A[8]</span></div></div>
+
+      <div class="essay-ans-item"><span class="q-no">S2-1</span><div><strong>解答例：</strong>イギリス・ドイツ・アメリカでは第一次世界大戦後（1919〜1928年）に女性参政権が認められ男女の普通選挙が実現したが、日本では1925年に男性普通選挙が実現したものの、女性参政権は第二次世界大戦後の1945年まで実現しなかった。<span class="ans-ref">p.107・109</span></div></div>
+      <div class="essay-ans-item"><span class="q-no">S2-2</span><div><strong>解答例：</strong>原敬内閣は直接国税の納税要件を10円以上から3円以上に引き下げたものの、納税要件を撤廃した普通選挙はおこなわなかったため、選挙権を求めるデモがたびたびおこった。<span class="ans-ref">p.108–109</span></div></div>
+
+      <div class="essay-ans-item"><span class="q-no">S3-1</span><div><strong>解答例：</strong>農村から工場などで働くために都市へ人々が流入したことや、1923年の関東大震災で打撃を受けたあと大規模な都市計画のもとで復興が進み再び人口が急増したこと、さらに1932年に市域を拡張して「大東京」が成立したことが背景にある。<span class="ans-ref">p.112</span></div></div>
+      <div class="essay-ans-item"><span class="q-no">S3-2</span><div><strong>解答例：</strong>映画（40銭）やコーヒー（10銭）、カレーライス（12銭）は白米10kg（2円〜2円50銭）と比べて庶民にも手が届きやすい価格であり、都市部で喫茶や映画などの大衆文化が広く親しまれていたことがわかる。一方、帝国大学授業料（年額120円）はこれらに比べて非常に高額であり、大学令による増設が進んだものの高等教育はなお限られた負担の大きいものであったことも読み取れる。<span class="ans-ref">p.112–113</span></div></div>
+
+      <div class="essay-ans-item"><span class="q-no">S4-1</span><div><strong>解答例：</strong>1940年時点で満州国の人口は漢人が85.3%と大多数を占め、日本人はわずか1.9%にすぎなかった。それにもかかわらず「五族協和」をうたいながら、実際には関東軍が清朝最後の皇帝溥儀を擁立し、事実上日本の支配下においていたという矛盾があった（リットン報告書でも中国の主権のもとでの自治と日本軍の撤退が求められた）。<span class="ans-ref">p.126</span></div></div>
+
+      <div class="essay-ans-item"><span class="q-no">S5-1</span><div><strong>解答例：</strong>日本は日中戦争を続けるために必要な工作機械・鉄類・石油といった軍事物資の66〜77%をアメリカからの輸入に頼っていたため、資産凍結や石油輸出禁止によって戦争継続に必要な物資の調達が極めて困難になったから。<span class="ans-ref">p.130–131</span></div></div>
+      <div class="essay-ans-item"><span class="q-no">S5-2</span><div><strong>解答例：</strong>アメリカは経済制裁解除の条件として中国・仏印からの全面撤兵などを求めた（ハル＝ノート）のに対し、日本（東条英機ら陸軍）は中国からの撤兵を認めず、妥協の余地はないとみて開戦に踏み切った点にある。<span class="ans-ref">p.131</span></div></div>
+    </div>
+    <h3>第4問：正誤組み合わせ問題 解答・解説（30問）</h3>
+    <div class="ans-grid">
+      <div class="ans-item"><span class="q-no">P01</span><div><span class="ans-term">2（X正・Y誤）</span><span class="ans-ref">p.107・109</span><br><span style="font-size:0.85rem;color:var(--mute);">Y：アメリカも1870年に男性普通選挙を実現済み。</span></div></div>
+      <div class="ans-item"><span class="q-no">P02</span><div><span class="ans-term">3（X誤・Y正）</span><span class="ans-ref">p.107–108</span><br><span style="font-size:0.85rem;color:var(--mute);">X：桂は立憲政友会と協力しない立場をとり、大正政変で退陣。</span></div></div>
+      <div class="ans-item"><span class="q-no">P03</span><div><span class="ans-term">2（X正・Y誤）</span><span class="ans-ref">p.108</span><br><span style="font-size:0.85rem;color:var(--mute);">Y：男性普通選挙を実現させたのは第1次加藤高明内閣。</span></div></div>
+      <div class="ans-item"><span class="q-no">P04</span><div><span class="ans-term">2（X正・Y誤）</span><span class="ans-ref">p.108</span><br><span style="font-size:0.85rem;color:var(--mute);">Y：首相は元老の推薦で決まり、内閣は議会に責任を負わなかった。</span></div></div>
+      <div class="ans-item"><span class="q-no">P05</span><div><span class="ans-term">1（X正・Y正）</span><span class="ans-ref">p.108–109</span></div></div>
+      <div class="ans-item"><span class="q-no">P06</span><div><span class="ans-term">2（X正・Y誤）</span><span class="ans-ref">p.109</span><br><span style="font-size:0.85rem;color:var(--mute);">Y：みずからの行動で差別からの解放を勝ちとろうとした。</span></div></div>
+      <div class="ans-item"><span class="q-no">P07</span><div><span class="ans-term">4（X誤・Y誤）</span><span class="ans-ref">p.111</span><br><span style="font-size:0.85rem;color:var(--mute);">X：1920年代に自動車・家電製品が急速に普及。Y：新中間層は増加。</span></div></div>
+      <div class="ans-item"><span class="q-no">P08</span><div><span class="ans-term">1（X正・Y正）</span><span class="ans-ref">p.112–113</span></div></div>
+      <div class="ans-item"><span class="q-no">P09</span><div><span class="ans-term">3（X誤・Y正）</span><span class="ans-ref">p.112–113</span><br><span style="font-size:0.85rem;color:var(--mute);">X：当初は裕福な人々向けの呉服店で、のちに雑貨なども扱った。</span></div></div>
+      <div class="ans-item"><span class="q-no">P10</span><div><span class="ans-term">4（X誤・Y誤）</span><span class="ans-ref">p.117</span><br><span style="font-size:0.85rem;color:var(--mute);">X：背景は農業不況と株式投機。Y：欧州や日本にも波及し生糸輸出激減。</span></div></div>
+      <div class="ans-item"><span class="q-no">P11</span><div><span class="ans-term">2（X正・Y誤）</span><span class="ans-ref">p.117</span><br><span style="font-size:0.85rem;color:var(--mute);">Y：フーヴァー＝モラトリアムは効果がなかった。</span></div></div>
+      <div class="ans-item"><span class="q-no">P12</span><div><span class="ans-term">3（X誤・Y正）</span><span class="ans-ref">p.117–118</span><br><span style="font-size:0.85rem;color:var(--mute);">X：自由主義と決別し政府が恒常的に市場と経済に関与した。</span></div></div>
+      <div class="ans-item"><span class="q-no">P13</span><div><span class="ans-term">4（X誤・Y誤）</span><span class="ans-ref">p.118</span><br><span style="font-size:0.85rem;color:var(--mute);">X：旧平価による金輸出解禁。Y：円高で輸出減少しデフレ深刻化。</span></div></div>
+      <div class="ans-item"><span class="q-no">P14</span><div><span class="ans-term">1（X正・Y正）</span><span class="ans-ref">p.119</span></div></div>
+      <div class="ans-item"><span class="q-no">P15</span><div><span class="ans-term">3（X誤・Y正）</span><span class="ans-ref">p.119</span><br><span style="font-size:0.85rem;color:var(--mute);">X：輸出を大きくのばしたのは綿織物業を中心とする産業。</span></div></div>
+      <div class="ans-item"><span class="q-no">P16</span><div><span class="ans-term">4（X誤・Y誤）</span><span class="ans-ref">p.121</span><br><span style="font-size:0.85rem;color:var(--mute);">X：イタリアは戦勝国。Y：一党独裁体制の成立は1926年。</span></div></div>
+      <div class="ans-item"><span class="q-no">P17</span><div><span class="ans-term">1（X正・Y正）</span><span class="ans-ref">p.121</span></div></div>
+      <div class="ans-item"><span class="q-no">P18</span><div><span class="ans-term">2（X正・Y誤）</span><span class="ans-ref">p.122</span><br><span style="font-size:0.85rem;color:var(--mute);">Y：連盟はおこなったのは経済制裁で、内容が不十分で効果なし。</span></div></div>
+      <div class="ans-item"><span class="q-no">P19</span><div><span class="ans-term">4（X誤・Y誤）</span><span class="ans-ref">p.122–123</span><br><span style="font-size:0.85rem;color:var(--mute);">X：1934年に連盟に加盟。Y：英仏は不干渉、ソ連は人民戦線側を支援。</span></div></div>
+      <div class="ans-item"><span class="q-no">P20</span><div><span class="ans-term">3（X誤・Y正）</span><span class="ans-ref">p.123</span><br><span style="font-size:0.85rem;color:var(--mute);">X：加わったのはイタリア（日独伊防共協定）。</span></div></div>
+      <div class="ans-item"><span class="q-no">P21</span><div><span class="ans-term">2（X正・Y誤）</span><span class="ans-ref">p.125</span><br><span style="font-size:0.85rem;color:var(--mute);">Y：共産党への弾圧を始めるとともに南京国民政府を成立させた。</span></div></div>
+      <div class="ans-item"><span class="q-no">P22</span><div><span class="ans-term">1（X正・Y正）</span><span class="ans-ref">p.125</span></div></div>
+      <div class="ans-item"><span class="q-no">P23</span><div><span class="ans-term">4（X誤・Y誤）</span><span class="ans-ref">p.126</span><br><span style="font-size:0.85rem;color:var(--mute);">X：海軍の反対をおさえて締結。Y：若槻内閣は不拡大方針。</span></div></div>
+      <div class="ans-item"><span class="q-no">P24</span><div><span class="ans-term">3（X誤・Y正）</span><span class="ans-ref">p.126</span><br><span style="font-size:0.85rem;color:var(--mute);">X：五・一五事件は海軍青年将校ら。斎藤内閣は満州国を承認。</span></div></div>
+      <div class="ans-item"><span class="q-no">P25</span><div><span class="ans-term">2（X正・Y誤）</span><span class="ans-ref">p.127</span><br><span style="font-size:0.85rem;color:var(--mute);">Y：汪兆銘は国民党の要人であった。</span></div></div>
+      <div class="ans-item"><span class="q-no">P26</span><div><span class="ans-term">4（X誤・Y誤）</span><span class="ans-ref">p.129</span><br><span style="font-size:0.85rem;color:var(--mute);">X：英仏はドイツに宣戦。Y：ソ連は連盟に加盟しており除名された。</span></div></div>
+      <div class="ans-item"><span class="q-no">P27</span><div><span class="ans-term">1（X正・Y正）</span><span class="ans-ref">p.129–130</span></div></div>
+      <div class="ans-item"><span class="q-no">P28</span><div><span class="ans-term">1（X正・Y正）</span><span class="ans-ref">p.130–131</span></div></div>
+      <div class="ans-item"><span class="q-no">P29</span><div><span class="ans-term">4（X誤・Y誤）</span><span class="ans-ref">p.132</span><br><span style="font-size:0.85rem;color:var(--mute);">X：ミッドウェー海戦は大敗。Y：1943年9月にイタリア新政府は無条件降伏。</span></div></div>
+      <div class="ans-item"><span class="q-no">P30</span><div><span class="ans-term">3（X誤・Y正）</span><span class="ans-ref">p.132–133</span><br><span style="font-size:0.85rem;color:var(--mute);">X：北フランス上陸作戦を協議したのはテヘラン会談（米・英・ソ）。</span></div></div>
+    </div>
+
+    <h3>第5問：出来事時系列並べ替え問題 解答・解説（10問）</h3>
+    <div class="ans-grid">
+      <div class="ans-item"><span class="q-no">T01</span><div><span class="ans-term">ア → イ → ウ</span><span class="ans-ref">p.108–109</span><br><span style="font-size:0.85rem;color:var(--mute);">ア：1911年 ／ イ：1916年 ／ ウ：1918年</span></div></div>
+      <div class="ans-item"><span class="q-no">T02</span><div><span class="ans-term">ウ → ア → イ</span><span class="ans-ref">p.109–113</span><br><span style="font-size:0.85rem;color:var(--mute);">ウ：1922年 ／ ア：1923年 ／ イ：1925年</span></div></div>
+      <div class="ans-item"><span class="q-no">T03</span><div><span class="ans-term">イ → ア → ウ</span><span class="ans-ref">p.117–121</span><br><span style="font-size:0.85rem;color:var(--mute);">イ：1922年 ／ ア：1929年 ／ ウ：1931年</span></div></div>
+      <div class="ans-item"><span class="q-no">T04</span><div><span class="ans-term">イ → ア → ウ</span><span class="ans-ref">p.118–126</span><br><span style="font-size:0.85rem;color:var(--mute);">イ：1927年 ／ ア：1930年 ／ ウ：1932年</span></div></div>
+      <div class="ans-item"><span class="q-no">T05</span><div><span class="ans-term">ウ → ア → イ</span><span class="ans-ref">p.117–126</span><br><span style="font-size:0.85rem;color:var(--mute);">ウ：1931年 ／ ア：1933年 ／ イ：1935年</span></div></div>
+      <div class="ans-item"><span class="q-no">T06</span><div><span class="ans-term">イ → ウ → ア</span><span class="ans-ref">p.123–127</span><br><span style="font-size:0.85rem;color:var(--mute);">イ：1936年 ／ ウ：1937年 ／ ア：1938年</span></div></div>
+      <div class="ans-item"><span class="q-no">T07</span><div><span class="ans-term">イ → ア → ウ</span><span class="ans-ref">p.129–130</span><br><span style="font-size:0.85rem;color:var(--mute);">イ：1939年8月 ／ ア：1940年6月 ／ ウ：1940年9月</span></div></div>
+      <div class="ans-item"><span class="q-no">T08</span><div><span class="ans-term">イ → ア → ウ</span><span class="ans-ref">p.130–131</span><br><span style="font-size:0.85rem;color:var(--mute);">イ：1941年3月 ／ ア：1941年8月 ／ ウ：1941年12月</span></div></div>
+      <div class="ans-item"><span class="q-no">T09</span><div><span class="ans-term">イ → ウ → ア</span><span class="ans-ref">p.132</span><br><span style="font-size:0.85rem;color:var(--mute);">イ：1942年6月 ／ ウ：1943年11月 ／ ア：1944年6月</span></div></div>
+      <div class="ans-item"><span class="q-no">T10</span><div><span class="ans-term">ア → ウ → イ</span><span class="ans-ref">p.133</span><br><span style="font-size:0.85rem;color:var(--mute);">ア：1945年2月 ／ ウ：1945年5月 ／ イ：1945年8月14日</span></div></div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
